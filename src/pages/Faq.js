@@ -27,7 +27,7 @@ const Faq = () => {
             <PageHero image={imageClinique} alt="statuette du Penseur de Rodin">Questions fréquentes</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     {FaqItems.map((item, index) => (
                         <div key={index}>
                             <h2 className="titre-section mt-12 mb-5">

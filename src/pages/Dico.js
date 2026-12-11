@@ -35,7 +35,7 @@ const Dico = () => {
             <PageHero image={imageDico} alt="randonneur au bord d’un lac de montagne face aux sommets enneigés">Dico EMDR</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     {DicoItems.map((item, index) => (
                         <div key={index}>
                             <h2 className="titre-section mt-12 mb-5">

@@ -10,7 +10,7 @@ const BougerLesYeux = () => {
             <PageHero image={EMDRYeux} alt="visage en gros plan avec deux doigts levés devant nous">Juste bouger les yeux ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         EMDR : qu’est-ce que cela veut dire ?
                     </h2>

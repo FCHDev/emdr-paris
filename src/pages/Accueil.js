@@ -75,7 +75,7 @@ const Accueil = () => {
                 <h2 className="titre-section titre-centre mb-10">Pourquoi j’aime être thérapeute EMDR ?</h2>
                 <div className="grid gap-6 md:grid-cols-2">
                     {raisons.map((r) => (
-                        <div key={r.titre} className="carte flex gap-5 items-start">
+                        <div key={r.titre} className="carte flex flex-col sm:flex-row gap-5 items-start">
                             <div className={`shrink-0 flex items-center justify-center h-16 w-16 rounded-full ${r.fond}`}>
                                 <img src={r.icone} alt="" aria-hidden="true" className="h-9 w-9"/>
                             </div>
@@ -211,8 +211,8 @@ const Accueil = () => {
             </section>
 
             {/*À PROPOS*/}
-            <section className="bg-orangePale mt-16 lg:mt-20 py-14 lg:py-16 px-4">
-                <div className="container mx-auto max-w-6xl">
+            <section className="bg-orangePale mt-16 lg:mt-20 py-14 lg:py-16">
+                <div className="container mx-auto max-w-6xl px-4">
                     <h2 className="titre-section mb-6">Étienne Duménil</h2>
                     <p className="mb-3">
                         Vous trouverez sur ce site différentes informations et cas cliniques concernant l’approche de

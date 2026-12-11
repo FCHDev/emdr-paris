@@ -14,7 +14,7 @@ const EmdrEfficace = () => {
             <PageHero image={imageEfficace} alt="paysage de montagne">Pourquoi l’EMDR est-il efficace ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         Comment fonctionne l’EMDR ?
                     </h2>

@@ -12,7 +12,7 @@ const EmdrMethode = () => {
             <PageHero image={imageMethode} alt="homme debout sur une crête au coucher du soleil">C'est quoi la méthode EMDR ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         La méthode EMDR
                     </h2>

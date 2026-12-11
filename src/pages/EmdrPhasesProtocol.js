@@ -10,7 +10,7 @@ const EmdrPhasesProtocol = () => {
             <PageHero image={imageDecouvert} alt="route traversant une forêt baignée de lumière">Les 8 phases du protocole</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
 
                     <p className="pb-3">
                         Quand on pense EMDR on pense psycho-trauma. D’ailleurs l’OMS préconise en priorité l’EMDR pour

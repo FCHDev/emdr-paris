@@ -11,7 +11,7 @@ const EmdrTrauma = () => {
             <PageHero image={imageTrauma} alt="femme qui se prend la tête entre les mains assise sur un canapé">Faut-il revivre son trauma pour s’en débarrasser ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         Pourquoi parler ne suffit pas à guérir d’un traumatisme ?
                     </h2>

@@ -15,7 +15,7 @@ const EmdrDecouvert = () => {
             <div className="container mx-auto max-w-6xl px-4 flex flex-col lg:flex-row gap-6 items-center lg:items-start font-classic mt-4">
                 <img className="max-h-[150px] lg:max-h-[200px] w-auto rounded-full lg:mt-12 shrink-0" src={francineShapiro}
                      alt="Francine Shapiro, emdr"/>
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         Bref historique de la thérapie EMDR
                     </h2>

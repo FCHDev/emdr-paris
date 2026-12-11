@@ -10,7 +10,7 @@ const EmdrClinique = () => {
             <PageHero image={imageClinique} alt="chemin de campagne bordé d’arbres en fin d’été">Est-ce que l'EMDR est fait pour moi ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="px-4 flex flex-col">
+                <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
                         EMDR : Pour quelles indications cliniques ?
                     </h2>
