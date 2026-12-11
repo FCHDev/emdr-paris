@@ -1,70 +1,28 @@
-# Getting Started with Create React App
+# therapieemdr.fr
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Site d'Étienne Duménil, psychologue clinicien et praticien EMDR (Paris 9 et Pontoise).
 
-## Available Scripts
+React 18, React Router 7, Tailwind CSS 3, construit avec Vite et hébergé sur Netlify.
 
-In the project directory, you can run:
+## Commandes
 
-### `npm start`
+- `npm install` : installe les dépendances.
+- `npm start` : lance le site en local sur http://localhost:3000, avec rechargement automatique.
+- `npm run build` : génère le site de production dans `build/`.
+- `npm run preview` : sert le contenu de `build/` en local pour le vérifier.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Déploiement
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Chaque push sur `main` déclenche un déploiement Netlify (réglages dans `netlify.toml` : commande
+`npm run build`, dossier publié `build/`, Node 22).
 
-### `npm test`
+## Repères
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/pages/` : une page par route (voir `src/App.jsx`). L'accueil est dans le bundle principal,
+  les autres pages sont chargées à la demande puis préchargées en tâche de fond.
+- `src/images.js` : variantes WebP des images (généré). Les photos de bandeau sont dans
+  `public/img/hero/` et préchargées par le script en tête de `index.html` : si une photo de bandeau change,
+  mettre à jour les deux.
+- `src/fonts.js` : polices auto-hébergées (@fontsource).
+- `public/__forms.html` : déclaration du formulaire de contact pour Netlify Forms.
+- `public/_headers`, `public/_redirects` : cache des fichiers statiques et redirection des routes vers l'application.

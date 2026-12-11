@@ -8,30 +8,18 @@
     "@fontsource/playfair-display": "^5.3.1",
     "@headlessui/react": "^1.7.12",
     "@headlessui/tailwindcss": "^0.1.2",
-    "@heroicons/react": "^2.0.16",
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
+    "@heroicons/react": "^2.2.0",
     "autoprefixer": "^10.4.12",
     "postcss": "^8.4.18",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.8.2",
-    "react-scripts": "5.0.1",
-    "tailwindcss": "^3.1.8",
-    "web-vitals": "^2.1.4"
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^3.1.8"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "browserslist": {
     "production": [
@@ -44,5 +32,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.6"
   }
 }

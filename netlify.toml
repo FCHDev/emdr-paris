@@ -1,0 +1,7 @@
+# Build Vite. Publie build/ (même dossier qu'avant).
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"

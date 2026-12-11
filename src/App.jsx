@@ -7,18 +7,39 @@ import Footer from "./components/Footer";
 import BlocRdv from "./components/BlocRdv";
 
 // Pages chargées à la demande (l'accueil reste dans le bundle principal).
-// webpackPrefetch : le navigateur les précharge en tâche de fond, la navigation reste instantanée.
-const Contact = lazy(() => import(/* webpackPrefetch: true */ "./pages/Contact"));
-const Faq = lazy(() => import(/* webpackPrefetch: true */ "./pages/Faq"));
-const EmdrClinique = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrClinique"));
-const BougerLesYeux = lazy(() => import(/* webpackPrefetch: true */ "./pages/BougerLesYeux"));
-const EmdrEfficace = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrEfficace"));
-const EmdrDecouvert = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrDecouvert"));
-const EmdrPhasesProtocol = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrPhasesProtocol"));
-const EmdrMethode = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrMethode"));
-const EmdrTrauma = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrTrauma"));
-const Dico = lazy(() => import(/* webpackPrefetch: true */ "./pages/Dico"));
-const MentionsLegales = lazy(() => import(/* webpackPrefetch: true */ "./pages/MentionsLegales"));
+const pages = {
+    Contact: () => import("./pages/Contact"),
+    Faq: () => import("./pages/Faq"),
+    EmdrClinique: () => import("./pages/EmdrClinique"),
+    BougerLesYeux: () => import("./pages/BougerLesYeux"),
+    EmdrEfficace: () => import("./pages/EmdrEfficace"),
+    EmdrDecouvert: () => import("./pages/EmdrDecouvert"),
+    EmdrPhasesProtocol: () => import("./pages/EmdrPhasesProtocol"),
+    EmdrMethode: () => import("./pages/EmdrMethode"),
+    EmdrTrauma: () => import("./pages/EmdrTrauma"),
+    Dico: () => import("./pages/Dico"),
+    MentionsLegales: () => import("./pages/MentionsLegales"),
+};
+const Contact = lazy(pages.Contact);
+const Faq = lazy(pages.Faq);
+const EmdrClinique = lazy(pages.EmdrClinique);
+const BougerLesYeux = lazy(pages.BougerLesYeux);
+const EmdrEfficace = lazy(pages.EmdrEfficace);
+const EmdrDecouvert = lazy(pages.EmdrDecouvert);
+const EmdrPhasesProtocol = lazy(pages.EmdrPhasesProtocol);
+const EmdrMethode = lazy(pages.EmdrMethode);
+const EmdrTrauma = lazy(pages.EmdrTrauma);
+const Dico = lazy(pages.Dico);
+const MentionsLegales = lazy(pages.MentionsLegales);
+
+// Une fois la page affichée, le navigateur précharge les autres pages en tâche de fond :
+// la navigation reste instantanée sans alourdir le premier chargement.
+if (typeof window !== "undefined") {
+    const prefetch = () => Object.values(pages).forEach((load) => load());
+    window.addEventListener("load", () =>
+        ("requestIdleCallback" in window ? window.requestIdleCallback(prefetch) : setTimeout(prefetch, 2000))
+    );
+}
 
 function App() {
     return (
