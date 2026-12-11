@@ -1,8 +1,6 @@
 import React from 'react';
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 
-// ⚠️ Les éléments entre crochets [À COMPLÉTER] doivent être remplis avant mise en ligne.
-
 const titleClass = "py-5 text-2xl text-bleu font-title font-semibold";
 const textClass = "pb-3 sm:text-lg";
 
@@ -18,10 +16,10 @@ const MentionsLegales = () => {
                 <h2 className={titleClass}>Éditeur du site</h2>
                 <p className={textClass}>
                     Étienne Duménil, psychologue clinicien, psychanalyste<br/>
-                    Adresse professionnelle : [À COMPLÉTER]<br/>
+                    Adresse professionnelle : 6 rue des Maréchaux, 95300 Pontoise<br/>
+                    Email : <a className="text-vert font-semibold" href="mailto:etiennedumenil@gmail.com">etiennedumenil@gmail.com</a><br/>
                     Téléphone : <a className="text-vert font-semibold" href="tel:+33633544582">06 33 54 45 82</a><br/>
-                    Numéro ADELI / RPPS : [À COMPLÉTER]<br/>
-                    Numéro SIRET : [À COMPLÉTER]<br/>
+                    Numéro SIRET : 525 043 402 00037<br/>
                     Directeur de la publication : Étienne Duménil
                 </p>
 
@@ -31,7 +29,7 @@ const MentionsLegales = () => {
                 <h2 className={titleClass}>Hébergement</h2>
                 <p className={textClass}>
                     Netlify, Inc.<br/>
-                    512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis<br/>
+                    101 2nd Street, San Francisco, CA 94105, États-Unis<br/>
                     <a className="text-vert font-semibold" href="https://www.netlify.com" target="_blank"
                        rel="noopener noreferrer">www.netlify.com</a>
                 </p>
@@ -46,7 +44,7 @@ const MentionsLegales = () => {
                 <p className={textClass}>
                     Conformément au Règlement général sur la protection des données (RGPD), vous disposez d’un droit
                     d’accès, de rectification et de suppression de vos données. Pour l’exercer, contactez
-                    Étienne Duménil par téléphone ou à l’adresse : [À COMPLÉTER]. Vous pouvez également adresser
+                    Étienne Duménil par téléphone ou par email à etiennedumenil@gmail.com. Vous pouvez également adresser
                     une réclamation à la CNIL (www.cnil.fr).
                 </p>
 
