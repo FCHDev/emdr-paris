@@ -39,7 +39,7 @@ const EmdrPhasesProtocol = () => {
                                 <span className="bg-gray-500 py-1 px-2 rounded">Phase 1</span>
                             </p>
 
-                            <p className="text-xl font-bold text-white sm:text-2xl">Anamèse du patient</p>
+                            <p className="text-xl font-bold text-white sm:text-2xl">Anamnèse du patient</p>
 
                             <div className="lg:mt-10">
                                 <div

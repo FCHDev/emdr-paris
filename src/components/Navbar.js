@@ -121,9 +121,14 @@ const Navbar = () => {
             "icon": iconClinic
         },
         {
-            "name": "- FAQ -",
+            "name": "FAQ",
             "url": "/faq",
             "icon": iconFaq
+        },
+        {
+            "name": "Contact",
+            "url": "/contact",
+            "icon": iconContact
         },
     ]
 
@@ -252,7 +257,7 @@ const Navbar = () => {
             </div>
 
             {/*BOUTON TELEPHONE*/}
-            <a href="tel:[+33]633544582">
+            <a href="tel:+33633544582">
                 <button
                     className="lg:hidden flex items-center justify-center mx-auto bg-orange text-white font-classic font-bold px-3 py-2 rounded-2xl transition ease-in-out lg:hover:-translate-y-1 lg:hover:scale-105 duration-300 my-5 lg:mb-16 mr-3">
                     <img src={smartphone} alt="telephone icon"/>
@@ -262,7 +267,7 @@ const Navbar = () => {
 
             {/*ICON TEL*/}
             <div className="hidden lg:flex xl:w-48 mr-3 2xl:mr-10">
-                <a href="tel:[+33]633544582">
+                <a href="tel:+33633544582">
                     <button
                         className="w-full text-base xl:text-sm flex items-center justify-center mx-auto bg-orange text-white font-classic font-bold px-2 py-2 rounded-2xl transition ease-in-out lg:hover:-translate-y-1 lg:hover:scale-105 duration-300">
                         <img src={smartphone} alt="telephone icon"/>

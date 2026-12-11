@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="robots" content="noindex"/>
+    <title>Formulaires</title>
+</head>
+<body>
+<!--
+  Squelette statique pour Netlify Forms.
+  Le formulaire de contact est rendu par React, donc invisible pour Netlify au moment du déploiement.
+  Ce fichier déclare le formulaire "contact" : ses champs doivent correspondre exactement à src/pages/Contact.js.
+-->
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="contact"/>
+    <input type="hidden" name="subject"/>
+    <input name="bot-field"/>
+    <input type="text" name="nom"/>
+    <input type="text" name="prenom"/>
+    <input type="email" name="email"/>
+    <input type="tel" name="telephone"/>
+    <textarea name="message"></textarea>
+    <input type="checkbox" name="consentement" value="oui"/>
+</form>
+</body>
+</html>
