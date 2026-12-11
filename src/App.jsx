@@ -1,6 +1,7 @@
 import {BrowserRouter, Route, Routes} from 'react-router-dom';
 import TopNavBanner from "./components/TopNavBanner";
 import Navbar from "./components/Navbar";
+import Bandeau from "./components/Bandeau";
 import Accueil from "./pages/Accueil";
 import React, {lazy, Suspense} from "react";
 import Footer from "./components/Footer";
@@ -69,6 +70,7 @@ function App() {
             </div>
             <BlocRdv/>
             <Footer/>
+            <Bandeau/>
         </BrowserRouter>
     );
 }

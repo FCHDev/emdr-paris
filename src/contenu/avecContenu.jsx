@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from "react";
-import { useTina } from "tinacms/dist/react";
+import { useTina, tinaField } from "tinacms/dist/react";
+
+// Attribut à poser sur un élément pour qu'un clic dessus, dans l'éditeur, ouvre le bon champ.
+export const champ = (objet, nom, index) => (objet?._content_source ? tinaField(objet, nom, index) : undefined);
 
 // Rend une page avec son contenu éditable (prop `contenu`).
 // - Sur le site : contenu = JSON importé au build, aucun code Tina chargé.
