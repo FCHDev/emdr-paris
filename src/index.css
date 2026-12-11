@@ -100,16 +100,16 @@ blockquote {
   margin: 0;
 }
 
-blockquote p {
+blockquote:not(.poeme) p {
   padding: 15px;
   border-radius: 5px;
   font-style: italic;
 }
 
-blockquote p::before {
+blockquote:not(.poeme) p::before {
   content: '\201C';
 }
 
-blockquote p::after {
+blockquote:not(.poeme) p::after {
   content: '\201D';
 }

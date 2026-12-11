@@ -50,22 +50,45 @@ const Accueil = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount/>
 
-            {/*BANDEAU D'ACCUEIL*/}
-            <section className="relative h-[520px] lg:h-[620px] overflow-hidden">
+            {/*BANDEAU D'ACCUEIL : le poème d'Éluard reste le cœur de la page*/}
+            <section className="relative min-h-[620px] lg:min-h-[640px] overflow-hidden flex">
                 <img className="absolute inset-0 w-full h-full object-cover" src={imageAccueil}
                      alt="deux randonneurs se tapent dans la main au sommet d’une montagne"/>
-                <div className="absolute inset-0 bg-black/30"/>
-                <div className="relative h-full flex flex-col items-center justify-center text-center px-6 pb-10">
-                    <span className="bg-orange text-white uppercase tracking-[0.2em] font-medium text-base lg:text-lg px-4 py-1 mb-6">
+                <div className="absolute inset-0 bg-black/40"/>
+                <div className="relative w-full flex flex-col items-center justify-center text-center px-6 pt-10 pb-16 lg:pb-20">
+                    <span className="bg-orange text-white uppercase tracking-[0.2em] font-medium text-sm lg:text-base px-4 py-1 mb-6">
                         Bienvenue
                     </span>
-                    <h1 className="max-w-3xl text-white font-title font-bold text-3xl lg:text-5xl leading-tight drop-shadow-md">
-                        Thérapie EMDR à Paris 9 et à Pontoise
+                    <figure className="max-w-4xl">
+                        <blockquote
+                            className="poeme font-title italic text-white text-base lg:text-[22px] leading-relaxed drop-shadow-md grid gap-x-12 gap-y-0 md:grid-cols-2 md:text-left">
+                            <p>
+                                « La nuit n’est jamais complète.<br/>
+                                Il y a toujours puisque je le dis,<br/>
+                                Puisque je l’affirme,<br/>
+                                Au bout du chagrin,<br/>
+                                une fenêtre ouverte,<br/>
+                                une fenêtre éclairée.<br/>
+                                Il y a toujours un rêve qui veille,
+                            </p>
+                            <p>
+                                Désir à combler,<br/>
+                                faim à satisfaire,<br/>
+                                un cœur généreux,<br/>
+                                une main tendue,<br/>
+                                une main ouverte,<br/>
+                                des yeux attentifs,<br/>
+                                une vie : la vie à se partager. »
+                            </p>
+                        </blockquote>
+                        <figcaption className="mt-4 text-white/90 text-sm drop-shadow">
+                            Paul Éluard, extrait du recueil <cite>Derniers poèmes d’amour</cite> (écrit en 1951)
+                        </figcaption>
+                    </figure>
+                    <h1 className="mt-8 text-white font-classic font-semibold text-sm lg:text-base uppercase tracking-wide drop-shadow">
+                        Étienne Duménil · Thérapie EMDR à Paris 9 et à Pontoise
                     </h1>
-                    <p className="mt-4 text-white text-base lg:text-lg drop-shadow">
-                        Étienne Duménil, psychologue clinicien, psychanalyste
-                    </p>
-                    <NavLink to="/methode" className="btn btn-menthe mt-8">Découvrir l’EMDR</NavLink>
+                    <NavLink to="/methode" className="btn btn-menthe mt-6">Découvrir l’EMDR</NavLink>
                 </div>
                 <Vague/>
             </section>
@@ -86,36 +109,6 @@ const Accueil = () => {
                         </div>
                     ))}
                 </div>
-            </section>
-
-            {/*CITATION ÉLUARD*/}
-            <section className="relative bg-orangePale mt-16 lg:mt-20 py-14 lg:py-16 px-6">
-                <figure className="max-w-4xl mx-auto text-center">
-                    <blockquote
-                        className="font-title italic text-bleu text-lg lg:text-xl leading-relaxed grid gap-6 md:grid-cols-2 md:text-left">
-                        <span>
-                            « La nuit n’est jamais complète.<br/>
-                            Il y a toujours puisque je le dis,<br/>
-                            Puisque je l’affirme,<br/>
-                            Au bout du chagrin,<br/>
-                            une fenêtre ouverte,<br/>
-                            une fenêtre éclairée.<br/>
-                            Il y a toujours un rêve qui veille,
-                        </span>
-                        <span>
-                            Désir à combler,<br/>
-                            faim à satisfaire,<br/>
-                            un cœur généreux,<br/>
-                            une main tendue,<br/>
-                            une main ouverte,<br/>
-                            des yeux attentifs,<br/>
-                            une vie : la vie à se partager. »
-                        </span>
-                    </blockquote>
-                    <figcaption className="mt-6 text-sm text-gray-700">
-                        Paul Éluard, extrait du recueil <cite>Derniers poèmes d’amour</cite> (écrit en 1951)
-                    </figcaption>
-                </figure>
             </section>
 
             {/*CONTENU*/}
