@@ -1,6 +1,7 @@
-import React, {useState} from 'react';
+import React, {useRef, useState} from 'react';
 import smartphone from "../assets/svg/smartphone.svg";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+import NosCabinets from "../components/NosCabinets";
 
 // Formulaire géré par Netlify Forms.
 // Le squelette statique public/__forms.html doit contenir exactement les mêmes champs.
@@ -22,6 +23,7 @@ const Contact = () => {
     const [form, setForm] = useState(initialState);
     // idle | sending | success | error
     const [status, setStatus] = useState("idle");
+    const infosLegales = useRef(null);
 
     const handleChange = (e) => {
         const {name, type, checked, value} = e.target;
@@ -163,6 +165,11 @@ const Contact = () => {
                                 </p>
                             )}
 
+                            <button type="button" onClick={() => infosLegales.current?.showModal()}
+                                    className="block italic underline text-sm font-classic text-vert">
+                                Informations légales
+                            </button>
+
                             <p className="text-xs font-classic text-gray-500">
                                 * Champs obligatoires. Vos données sont transmises uniquement à Étienne Duménil,
                                 ne sont jamais revendues et ne sont conservées que le temps nécessaire au traitement de votre
@@ -172,6 +179,44 @@ const Contact = () => {
                     )}
                 </div>
             </section>
+
+            <NosCabinets/>
+
+            {/*FENÊTRE "INFORMATIONS LÉGALES" (RGPD du formulaire)*/}
+            <dialog ref={infosLegales} aria-labelledby="titre-infos-legales"
+                    onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }}
+                    className="m-auto w-[calc(100%-2rem)] max-w-xl max-h-[90vh] rounded-[10px] p-0 backdrop:bg-black/50">
+                <div className="p-6 lg:p-8 font-classic text-sm text-gray-700 space-y-3">
+                    <h2 id="titre-infos-legales" className="sous-titre !text-vert mb-2">Informations légales</h2>
+                    <p>
+                        Les informations recueillies sur ce formulaire sont enregistrées dans un fichier informatisé
+                        par Étienne Duménil pour le traitement de votre demande. Elles transitent par le service de
+                        formulaires de l’hébergeur du site (Netlify, Inc.).
+                    </p>
+                    <p>
+                        Les données collectées sont communiquées au seul destinataire suivant : etiennedumenil@gmail.com.
+                        Elles ne sont ni cédées ni revendues, et ne sont conservées que le temps nécessaire au
+                        traitement de votre demande.
+                    </p>
+                    <p>
+                        Vous pouvez accéder aux données vous concernant, les rectifier, demander leur effacement ou
+                        exercer votre droit à la limitation du traitement de vos données. Consultez le
+                        site <a className="underline text-vert" href="https://www.cnil.fr" target="_blank"
+                                rel="noopener noreferrer">cnil.fr</a> pour plus d’informations sur vos droits.
+                    </p>
+                    <p>
+                        Pour exercer ces droits ou pour toute question sur le traitement de vos données, vous pouvez
+                        contacter : Étienne Duménil, etiennedumenil@gmail.com, 6 rue des Maréchaux, 95300 Pontoise.
+                    </p>
+                    <p>
+                        Si vous estimez, après nous avoir contactés, que vos droits « Informatique et Libertés » ne
+                        sont pas respectés, vous pouvez adresser une réclamation à la CNIL.
+                    </p>
+                    <form method="dialog" className="pt-3">
+                        <button className="btn btn-canard">Fermer</button>
+                    </form>
+                </div>
+            </dialog>
         </div>
     );
 };

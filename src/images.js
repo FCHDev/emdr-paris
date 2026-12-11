@@ -7,6 +7,12 @@ import plombier_500 from "./assets/images/opt/plombier-500.webp";
 import plombier_1029 from "./assets/images/opt/plombier-1029.webp";
 import francine_400 from "./assets/images/opt/francine-400.webp";
 import cerclePsy_186 from "./assets/images/opt/cerclePsy-186.webp";
+import pontoise_640 from "./assets/images/opt/pontoise-640.webp";
+import pontoise_1024 from "./assets/images/opt/pontoise-1024.webp";
+import pontoise_1600 from "./assets/images/opt/pontoise-1600.webp";
+import madeleine_640 from "./assets/images/opt/madeleine-640.webp";
+import madeleine_1024 from "./assets/images/opt/madeleine-1024.webp";
+import madeleine_1600 from "./assets/images/opt/madeleine-1600.webp";
 import phase1_700 from "./assets/images/opt/phase-1-700.webp";
 import phase1_1400 from "./assets/images/opt/phase-1-1400.webp";
 import phase2_700 from "./assets/images/opt/phase-2-700.webp";
@@ -42,6 +48,8 @@ const img = {
     plombier: {src: plombier_1029, srcSet: `${plombier_500} 500w, ${plombier_1029} 1029w`, width: 1029, height: 687},
     francine: {src: francine_400, srcSet: `${francine_400} 400w`, width: 400, height: 400},
     cerclePsy: {src: cerclePsy_186, srcSet: `${cerclePsy_186} 186w`, width: 186, height: 258},
+    pontoise: {src: pontoise_1600, srcSet: `${pontoise_640} 640w, ${pontoise_1024} 1024w, ${pontoise_1600} 1600w`, width: 1600, height: 1200},
+    madeleine: {src: madeleine_1600, srcSet: `${madeleine_640} 640w, ${madeleine_1024} 1024w, ${madeleine_1600} 1600w`, width: 1600, height: 1123},
     phase1: {src: phase1_1400, srcSet: `${phase1_700} 700w, ${phase1_1400} 1400w`, width: 1400, height: 934},
     phase2: {src: phase2_1400, srcSet: `${phase2_700} 700w, ${phase2_1400} 1400w`, width: 1400, height: 931},
     phase3: {src: phase3_1400, srcSet: `${phase3_700} 700w, ${phase3_1400} 1400w`, width: 1400, height: 1100},
