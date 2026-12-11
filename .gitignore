@@ -21,3 +21,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# TinaCMS
+/public/admin
+/tina/__generated__

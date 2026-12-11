@@ -1,5 +1,11 @@
 import React from 'react';
 import img from "../images";
+import contenuAccueil from "../../content/accueil.json";
+import { avecContenu } from "../avecContenu";
+
+const chargerAccueil = () =>
+    import("../../tina/__generated__/client").then(({ default: client }) =>
+        client.queries.accueil({ relativePath: "accueil.json" }));
 import {NavLink} from "react-router-dom";
 import SVGProtocol from "../assets/svg/checklist.svg";
 import SVGTherapy from "../assets/svg/therapy.svg";
@@ -43,7 +49,7 @@ const raisons = [
     },
 ];
 
-const Accueil = () => {
+const Accueil = ({contenu}) => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount/>
@@ -85,9 +91,9 @@ const Accueil = () => {
                         </figcaption>
                     </figure>
                     <h1 className="mt-8 text-white font-classic font-semibold text-sm lg:text-base uppercase tracking-wide drop-shadow">
-                        Étienne Duménil · Thérapie EMDR à Paris 9 et à Pontoise
+                        {contenu.titre}
                     </h1>
-                    <NavLink to="/methode" className="btn btn-menthe mt-6">Découvrir l’EMDR</NavLink>
+                    <NavLink to="/methode" className="btn btn-menthe mt-6">{contenu.bouton}</NavLink>
                 </div>
                 <Vague/>
             </section>
@@ -233,4 +239,4 @@ const Accueil = () => {
     );
 };
 
-export default Accueil;
+export default avecContenu(Accueil, "accueil", contenuAccueil, chargerAccueil);
