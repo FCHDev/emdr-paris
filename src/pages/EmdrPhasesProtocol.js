@@ -24,8 +24,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1495653797063-114787b77b23?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2940&q=80"
+                            src="https://images.unsplash.com/photo-1495653797063-114787b77b23?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -59,8 +62,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1489659639091-8b687bc4386e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2946&q=80"
+                            src="https://images.unsplash.com/photo-1489659639091-8b687bc4386e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -93,8 +99,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1596008194705-2091cd6764d4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2839&q=80"
+                            src="https://images.unsplash.com/photo-1596008194705-2091cd6764d4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -161,8 +170,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1467015806515-b6effeb01f5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2940&q=80"
+                            src="https://images.unsplash.com/photo-1467015806515-b6effeb01f5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -198,8 +210,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2874&q=80"
+                            src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -224,8 +239,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/uploads/1412533519888a485b488/bb9f9777?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2940&q=80"
+                            src="https://images.unsplash.com/uploads/1412533519888a485b488/bb9f9777?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -251,8 +269,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1590007530236-b51ff30f5d3b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2940&q=80"
+                            src="https://images.unsplash.com/photo-1590007530236-b51ff30f5d3b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
@@ -281,8 +302,11 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2944&q=80"
+                            src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
+                            loading="lazy"
+                            decoding="async"
+                            onError={(e) => { e.currentTarget.style.display = "none"; }}
                         />
                         <div className="relative p-6 lg:p-9">
                             <p className="text-sm font-semibold uppercase tracking-widest mb-3">
