@@ -14,6 +14,7 @@ import EmdrMethode from "./pages/EmdrMethode";
 import EmdrTrauma from "./pages/EmdrTrauma";
 import Dico from "./pages/Dico";
 import Footer from "./components/Footer";
+import BlocRdv from "./components/BlocRdv";
 import MentionsLegales from "./pages/MentionsLegales";
 
 function App() {
@@ -40,6 +41,7 @@ function App() {
                     <Route path="*" element={<Accueil />} />
                 </Routes>
             </div>
+            <BlocRdv/>
             <Footer/>
         </BrowserRouter>
     );

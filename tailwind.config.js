@@ -14,9 +14,9 @@ module.exports = {
             },
 
             fontFamily: {
-                'classic': ['Montserrat'],
-                'title': ['Playfair Display'],
-                'hand': ['Dancing Script'],
+                'classic': ['Montserrat', 'sans-serif'],
+                'title': ['"Playfair Display"', 'serif'],
+                'hand': ['"Dancing Script"', 'cursive'],
             },
             keyframes: {
                 appear: {
