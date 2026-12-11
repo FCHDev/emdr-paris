@@ -1,5 +1,13 @@
 import React from 'react';
 import imageDecouvert from "../assets/images/forest.jpg"
+import phase1 from "../assets/images/phases/phase-1.jpg"
+import phase2 from "../assets/images/phases/phase-2.jpg"
+import phase3 from "../assets/images/phases/phase-3.jpg"
+import phase4 from "../assets/images/phases/phase-4.jpg"
+import phase5 from "../assets/images/phases/phase-5.jpg"
+import phase6 from "../assets/images/phases/phase-6.jpg"
+import phase7 from "../assets/images/phases/phase-7.jpg"
+import phase8 from "../assets/images/phases/phase-8.jpg"
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -24,7 +32,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1495653797063-114787b77b23?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase1}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -62,7 +70,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1489659639091-8b687bc4386e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase2}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -99,7 +107,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1596008194705-2091cd6764d4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase3}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -170,7 +178,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1467015806515-b6effeb01f5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase4}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -210,7 +218,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase5}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -239,7 +247,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/uploads/1412533519888a485b488/bb9f9777?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase6}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -269,7 +277,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1590007530236-b51ff30f5d3b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase7}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -302,7 +310,7 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1400&q=70"
+                            src={phase8}
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
