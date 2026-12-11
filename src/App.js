@@ -14,6 +14,7 @@ import EmdrMethode from "./pages/EmdrMethode";
 import EmdrTrauma from "./pages/EmdrTrauma";
 import Dico from "./pages/Dico";
 import Footer from "./components/Footer";
+import MentionsLegales from "./pages/MentionsLegales";
 
 function App() {
     return (
@@ -35,6 +36,7 @@ function App() {
                     <Route exact path="/faq" element={<Faq/>}/>
                     <Route exact path="/dico" element={<Dico/>}/>
                     <Route exact path="/contact" element={<Contact/>}/>
+                    <Route exact path="/mentions-legales" element={<MentionsLegales/>}/>
                     <Route path="*" element={<Accueil />} />
                 </Routes>
             </div>

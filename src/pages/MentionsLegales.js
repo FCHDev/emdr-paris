@@ -1,0 +1,68 @@
+import React from 'react';
+import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+
+// ⚠️ Les éléments entre crochets [À COMPLÉTER] doivent être remplis avant mise en ligne.
+
+const titleClass = "py-5 text-2xl text-bleu font-title font-semibold";
+const textClass = "pb-3 sm:text-lg";
+
+const MentionsLegales = () => {
+    return (
+        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10 mb-32">
+            <ScrollToTopOnMount/>
+            <div className="container mx-auto font-classic animate-appear mt-10 px-5 max-w-screen-md">
+                <h1 className="pt-10 pb-5 text-4xl text-bleu font-title font-semibold">
+                    Mentions légales
+                </h1>
+
+                <h2 className={titleClass}>Éditeur du site</h2>
+                <p className={textClass}>
+                    Étienne Duménil, psychologue clinicien, psychanalyste<br/>
+                    Adresse professionnelle : [À COMPLÉTER]<br/>
+                    Téléphone : <a className="text-vert font-semibold" href="tel:+33633544582">06 33 54 45 82</a><br/>
+                    Numéro ADELI / RPPS : [À COMPLÉTER]<br/>
+                    Numéro SIRET : [À COMPLÉTER]<br/>
+                    Directeur de la publication : Étienne Duménil
+                </p>
+
+                <h2 className={titleClass}>Réalisation</h2>
+                <p className={textClass}>François Chevalier</p>
+
+                <h2 className={titleClass}>Hébergement</h2>
+                <p className={textClass}>
+                    Netlify, Inc.<br/>
+                    512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis<br/>
+                    <a className="text-vert font-semibold" href="https://www.netlify.com" target="_blank"
+                       rel="noopener noreferrer">www.netlify.com</a>
+                </p>
+
+                <h2 className={titleClass}>Données personnelles</h2>
+                <p className={textClass}>
+                    Les informations transmises via le formulaire de contact (nom, prénom, email, téléphone,
+                    message) sont utilisées uniquement pour répondre à votre demande de consultation. Elles ne
+                    sont ni cédées ni revendues, et ne sont conservées que le temps nécessaire au traitement de
+                    votre demande.
+                </p>
+                <p className={textClass}>
+                    Conformément au Règlement général sur la protection des données (RGPD), vous disposez d’un droit
+                    d’accès, de rectification et de suppression de vos données. Pour l’exercer, contactez
+                    Étienne Duménil par téléphone ou à l’adresse : [À COMPLÉTER]. Vous pouvez également adresser
+                    une réclamation à la CNIL (www.cnil.fr).
+                </p>
+
+                <h2 className={titleClass}>Cookies</h2>
+                <p className={textClass}>
+                    Ce site ne dépose aucun cookie de mesure d’audience ni de publicité.
+                </p>
+
+                <h2 className={titleClass}>Propriété intellectuelle</h2>
+                <p className={textClass}>
+                    L’ensemble des textes de ce site est la propriété d’Étienne Duménil. Toute reproduction sans
+                    autorisation préalable est interdite.
+                </p>
+            </div>
+        </div>
+    );
+};
+
+export default MentionsLegales;
