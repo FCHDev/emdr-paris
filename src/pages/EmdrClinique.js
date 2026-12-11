@@ -33,7 +33,7 @@ const EmdrClinique = () => {
                         EMDR : Pour quelles indications cliniques ?
                     </h3>
                     <p className="pb-3 sm:text-lg 2xl:text-xl">
-                        C’est vous qui activer le processus de guérison. Vous en gardez le contrôle exclusif. Rien ne se
+                        C’est vous qui activez le processus de guérison. Vous en gardez le contrôle exclusif. Rien ne se
                         fait « à votre insu ». <br/>
                         D’ailleurs, nous déciderons ensemble d’un « signal stop » qui vous
                         permettra de suspendre à tout moment ce qui en train de se passer (si vous sortez de votre
@@ -48,7 +48,7 @@ const EmdrClinique = () => {
                         d’intervention. En cela, en cas de traumas complexes, de troubles graves de la personnalité avec
                         risques dissociatifs, on orientera le patient chez un thérapeute EMDR chevronné. <br/><br/>
                         <span className="font-semibold">Un point d’attention tout de même :</span> <br/>
-                        Les personnes qui ont eu un trama neurologique (attention aux crises d’épilepsie) <br/>
+                        Les personnes qui ont eu un trauma neurologique (attention aux crises d’épilepsie) <br/>
                         Les femmes enceintes, au début on évite (principe de précaution)
                     </p>
                     <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
