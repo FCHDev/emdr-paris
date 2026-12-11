@@ -47,15 +47,15 @@ const Contact = () => {
 
     return (
         <div
-            className="min-h-[80vh] flex flex-col justify-center items-center mx-auto mt-[10vh] sm:mb-[4vh] md:pt-5 animate-appear">
+            className="flex flex-col items-center pt-[90px] lg:pt-[125px] pb-16">
             <ScrollToTopOnMount/>
-            <section className="container rounded-xl md:px-16">
+            <section className="container rounded-[10px] md:px-16">
                 <div className="py-8 px-4 mx-auto max-w-screen-md">
-                    <h1 className="text-center pt-10 pb-5 text-3xl text-bleu font-title font-semibold">
+                    <h1 className="titre-section titre-centre mt-12 mb-8 !text-[34px] lg:!text-[40px]">
                         Contact
                     </h1>
                     {/*TEXTE INTRO CONTACT*/}
-                    <p className="font-light text-center text-gray-500 font-classic sm:text-lg mb-8 lg:mb-16">
+                    <p className="text-center text-gray-700 font-classic mb-8">
                         La prise de RDV par email vous permet, si vous le souhaitez, d’exposer le contexte de votre
                         demande de consultation. Merci de bien indiquer vos coordonnées téléphoniques.
                         En effet, il est important pour moi de pouvoir échanger de vive voix avec vous afin de
@@ -68,13 +68,13 @@ const Contact = () => {
 
                     {/*BOUTON TELEPHONE*/}
                     <a href="tel:+33633544582"
-                       className="flex w-fit items-center justify-center mx-auto bg-orange text-white font-classic font-bold px-5 py-2 rounded-2xl transition ease-in-out lg:hover:-translate-y-1 lg:hover:scale-105 duration-300 mt-5 mb-8 lg:mb-16">
+                       className="btn btn-orange !flex mx-auto mt-2 mb-12 w-fit">
                         <img src={smartphone} alt=""/>
                         <span className="ml-2 md:block">06 33 54 45 82</span>
                     </a>
 
                     {status === "success" ? (
-                        <div role="status" className="rounded-xl bg-vertflashPale border border-vertflash p-6 text-center font-classic">
+                        <div role="status" className="rounded-[10px] bg-vertflashPale border border-vertflash p-6 text-center font-classic">
                             <p className="text-lg font-semibold text-vert pb-2">Votre message a bien été envoyé.</p>
                             <p className="text-gray-700">Je reviens vers vous très rapidement.</p>
                             <button type="button" className="mt-4 underline text-vert" onClick={() => setStatus("idle")}>
@@ -152,7 +152,7 @@ const Contact = () => {
                             </div>
 
                             <button type="submit" disabled={status === "sending"}
-                                    className="py-3 px-5 text-base font-medium text-center text-white rounded-lg bg-vert sm:w-fit hover:bg-bleu focus:ring-4 focus:outline-none focus:ring-vertflash font-classic disabled:opacity-60">
+                                    className="btn btn-canard focus:ring-4 focus:outline-none focus:ring-vertflash disabled:opacity-60">
                                 {status === "sending" ? "Envoi en cours…" : "Envoyer"}
                             </button>
 

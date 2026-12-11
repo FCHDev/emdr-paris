@@ -1,6 +1,7 @@
 import React from 'react';
 import imageDico from "../assets/images/laccheserys.jpeg";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+import PageHero from "../components/PageHero";
 
 const Dico = () => {
 
@@ -29,26 +30,19 @@ const Dico = () => {
     ]
 
     return (
-        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10 mb-60">
+        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
-            <div className="w-full mx-auto h-[300px] overflow-y-hidden relative -z-10">
-                <img className="absolute -top-[200px] w-full object-cover" src={imageDico} alt="accueil"/>
-                <div className="absolute top-0 bg-bleu w-full h-full text-white bg-opacity-40 ">
-                    <h1 className="text-5xl font-title font-semibold pl-32 pt-20">
-                        Dico EMDR
-                    </h1>
-                </div>
-            </div>
+            <PageHero image={imageDico} alt="randonneur au bord d’un lac de montagne face aux sommets enneigés">Dico EMDR</PageHero>
 
-            <div className="container mx-auto flex font-classic animate-appear mt-10">
-                <div className="px-5 flex flex-col justify-center">
+            <div className="container mx-auto max-w-6xl flex font-classic mt-4">
+                <div className="px-4 flex flex-col">
                     {DicoItems.map((item, index) => (
                         <div key={index}>
-                            <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+                            <h2 className="titre-section mt-12 mb-5">
                                 {item.title}
-                            </h3>
+                            </h2>
                             {item.content.map((content, index) => (
-                                <p className="pb-3 sm:text-lg 2xl:text-xl" key={index}>
+                                <p className="pb-3" key={index}>
                                     {content}
                                 </p>
                             ))}

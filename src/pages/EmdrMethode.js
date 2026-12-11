@@ -2,61 +2,43 @@ import React from 'react';
 import imageMethode from "../assets/images/man_sunset.jpg";
 import imagePlombier from "../assets/images/plombier.jpg";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+import PageHero from "../components/PageHero";
 
 const EmdrMethode = () => {
     return (
-        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10">
+        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <div className="flex h-[300px] items-center font-classic overflow-hidden bg-orangePale relative -z-10">
-                <div className="absolute flex top-0 bg-bleu w-full h-full bg-opacity-30 text-white">
-                    <h1 className="w-1/2 text-4xl lg:text-5xl font-title font-semibold pl-10 pt-20">
-                        C'est quoi la méthode EMDR ?
-                    </h1>
-                </div>
-                <img
-                    className="w-full min-w-[320px] h-full lg:h-auto lg:pt-28 object-cover"
-                    src={imageMethode}
-                    alt="coucher de soleil"/>
-            </div>
+            <PageHero image={imageMethode} alt="homme debout sur une crête au coucher du soleil">C'est quoi la méthode EMDR ?</PageHero>
 
-            {/*<div className="w-full mx-auto h-[300px] lg:h-[300px] overflow-y-hidden relative -z-10">*/}
-            {/*    <img className="absolute lg:-top-[300px] w-full object-cover" src={imageMethode} alt="accueil"/>*/}
-            {/*    <div className="absolute top-0 bg-bleu w-full h-full text-white bg-opacity-20">*/}
-            {/*        <h1 className="text-4xl lg:text-5xl font-title font-semibold lg:pl-32 pl-10 pt-20">*/}
-            {/*            C'est quoi la méthode EMDR ?*/}
-            {/*        </h1>*/}
-            {/*    </div>*/}
-            {/*</div>*/}
-
-            <div className="container mx-auto flex font-classic animate-appear mt-10">
-                <div className="px-5 flex flex-col justify-center">
-                    <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+            <div className="container mx-auto max-w-6xl flex font-classic mt-4">
+                <div className="px-4 flex flex-col">
+                    <h2 className="titre-section mt-12 mb-5">
                         La méthode EMDR
-                    </h3>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    </h2>
+                    <p className="pb-3">
                         Si l’on devait résumer la méthode EMDR en un mot. Nous choisirions celui d’<span
                         className="font-semibold">INTÉGRATION</span>. <br/>
                         Ne plus parler de traumas, mais d’expériences de vie négatives non digérées.
                     </p>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    <p className="pb-3">
                         Quand un évènement survient, des informations s’encodent avec :
                     </p>
-                    <ul className="pb-3 w-3/4 mx-auto sm:text-lg 2xl:text-xl">
+                    <ul className="pb-3 w-3/4 mx-auto">
                         <li>✓ Des perceptions (les 5 sens = images, sons, odeurs, toucher, goût)</li>
                         <li>✓ Des pensées</li>
                         <li>✓ Des émotions</li>
                         <li>✓ Des sensations physiques</li>
                         <li>✓ Des croyances</li>
                     </ul>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    <p className="pb-3">
                         La plupart du temps la personne aura tendance à se focaliser sur une seule dimension de
                         l’expérience alors que pour guérir il s’agit d’associer ensemble ces cinq dimensions de
                         l’expérience.
                     </p>
                     <div className="flex flex-col lg:flex-row">
-                        <img className="lg:h-[250px]" src={imagePlombier} alt="un plombier qui dépanne une machine à laver"/>
-                        <p className="bg-vertflashPale p-3 rounded-r-xl sm:text-lg lg:text-xl 2xl:text-2xl">
+                        <img className="lg:h-[250px] w-full lg:w-auto object-cover rounded-t-[10px] lg:rounded-l-[10px] lg:rounded-tr-none" src={imagePlombier} alt="un plombier qui dépanne une machine à laver"/>
+                        <p className="encadre lg:rounded-l-none">
                             <span className="font-semibold">Cas clinique</span> <br/>Pierre est artisan plombier. Après une
                             grosse journée de boulot il a eu un accident de voiture où il a fait plusieurs tonneaux sur
                             l’autoroute… Il faisait nuit et ce qui le frappe en priorité dans cet évènement est la couleur
@@ -65,7 +47,7 @@ const EmdrMethode = () => {
                             <span className="pb-10">Trauma simple = va vite = le patient n’est pas touché dans son identité.</span>
                         </p>
                     </div>
-                    <p className="py-3 sm:text-lg 2xl:text-xl">
+                    <p className="py-3">
                         Ainsi quand on personne dit je souffre de ci, de ça, le thérapeute EMDR enfile ses lunettes
                         (modèle TAI, collection EMDR 😀) et comprendra les choses selon « l’approche EMDR » : vos
                         symptômes sont des manifestations de comment l’information est stockée. Et si vous continuez à
@@ -74,13 +56,13 @@ const EmdrMethode = () => {
                         Dans la pathologie les différentes composantes de
                         l’expériences fonctionnent de manières isolées et ne sont pas « intégrées ».
                     </p>
-                    <p className="py-3 sm:text-lg 2xl:text-xl">
+                    <p className="py-3">
                         C’est un des postulats fondamentaux de la thérapie EMDR posé par son inventrice Francine Shapiro
                         : tout comme le corps a une capacité innée d’auto-guérison (cf coupure/cicatrisation), les
                         blessures psychiques ont vocation à être retraitées correctement par le cerveau (réseaux de
                         mémoire adaptatifs).
                     </p>
-                    <p className="py-3 sm:text-lg 2xl:text-xl">
+                    <p className="py-3">
                         À la base de l’EMDR l’on retrouve un nom barbare : « <span className="underline">le traitement adaptatif de l’information</span> ».
                         Rassurez-vous c’est simple à comprendre : tout ce que le cerveau reçoit il l’enregistre et il le
                         traite. Par exemple les « petits » traumas sont traités par le cerveau la nuit pendant la face
@@ -92,7 +74,7 @@ const EmdrMethode = () => {
                         solution adaptative aura pour conséquence d’aboutir à un rééquilibrage du corps, des pensées et
                         des émotions.
                     </p>
-                    <p className="pb-3 bg-vertflashPale p-3 rounded-xl sm:text-lg lg:text-xl 2xl:text-2xl">
+                    <p className="encadre my-4">
                         <span className="font-semibold">Exemple</span> <br/>Lors de notre première rencontre, Jeanne
                         évoque le décès de sa sœur survenu il y a dix ans. Elle dit que c’est toujours dur mais que le
                         temps a fait son œuvre. <br/>
@@ -109,7 +91,7 @@ const EmdrMethode = () => {
                         rire et chanter à nouveau car l’amour ça rend joyeux ». <br/>
                         Merci jeanne pour cette leçon de vie !
                     </p>
-                    <p className="py-3 sm:text-lg 2xl:text-xl">
+                    <p className="py-3">
                         Poursuivons : ce n’est pas le souvenir de l’événement qui change, mais son impact émotionnel. La
                         thérapie EMDR apporte une modification progressive des traces émotionnelles laissées par
                         certains évènements. Ainsi, notre regard, notre ressenti concernant ces événements changent et

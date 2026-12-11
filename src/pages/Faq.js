@@ -1,6 +1,7 @@
 import React from 'react';
 import imageClinique from "../assets/images/questions.jpg";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+import PageHero from "../components/PageHero";
 
 const Faq = () => {
 
@@ -20,58 +21,39 @@ const Faq = () => {
     ]
 
     return (
-        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10 mb-32">
+        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <div className="flex h-[300px] items-center font-classic overflow-hidden bg-orangePale relative -z-10">
-                <div className="absolute flex top-0 bg-bleu w-full h-full bg-opacity-30 text-white">
-                    <h1 className="w-4/5 lg:w-1/2 text-4xl lg:text-5xl font-title font-semibold pl-10 pt-20">
-                        F.A.Q.
-                    </h1>
-                </div>
-                <img
-                    className="w-full min-w-[320px] h-full lg:h-auto object-cover"
-                    src={imageClinique}
-                    alt="femme qui se prend la tête entre les mains assise sur un canapé"/>
-            </div>
+            <PageHero image={imageClinique} alt="statuette du Penseur de Rodin">Questions fréquentes</PageHero>
 
-            {/*<div className="w-full mx-auto h-[300px] overflow-y-hidden relative -z-10">*/}
-            {/*    <img className="absolute -top-[200px] w-full object-cover" src={imageClinique} alt="accueil"/>*/}
-            {/*    <div className="absolute top-0 bg-bleu w-full h-full text-white bg-opacity-40 ">*/}
-            {/*        <h1 className="text-4xl lg:text-5xl font-title font-semibold lg:pl-32 pl-10 pt-20">*/}
-            {/*            F.A.Q.*/}
-            {/*        </h1>*/}
-            {/*    </div>*/}
-            {/*</div>*/}
-
-            <div className="container mx-auto flex font-classic animate-appear mt-10">
-                <div className="px-5 flex flex-col justify-center">
+            <div className="container mx-auto max-w-6xl flex font-classic mt-4">
+                <div className="px-4 flex flex-col">
                     {FaqItems.map((item, index) => (
                         <div key={index}>
-                            <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+                            <h2 className="titre-section mt-12 mb-5">
                                 {item.title}
-                            </h3>
+                            </h2>
                             {item.content.map((content, index) => (
-                                <p className="pb-3 sm:text-lg 2xl:text-xl" key={index}>
+                                <p className="pb-3" key={index}>
                                     {content}
                                 </p>
                             ))}
                         </div>
                     ))}
-                    <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+                    <h2 className="titre-section mt-12 mb-5">
                         Est-ce que Etienne Duménil ne pratique que la psychothérapie EMDR ?
-                    </h3>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    </h2>
+                    <p className="pb-3">
                         La réponse est non. Je suis psychologue clinicien psychanalyste. Philosophe de première formation. L’EMDR est une corde importante à mon arc thérapeutique mais certainement pas la seule. C’est comme lorsque que l’on rénove une maison : c’est mieux de ne pas avoir un seul outil dans sa boîte. <br/>
                         Pour en savoir plus sur mon parcours et mon cadre de travail je vous invite à consulter mon site internet principal
-                        <a className="font-semibold pl-1 text-lg text-vert" href="https://www.psy95.paris" rel="noopener noreferrer" target="_blank">
+                        <a className="font-semibold pl-1 text-vert underline" href="https://www.psy95.paris" rel="noopener noreferrer" target="_blank">
                         www.psy95.paris
                         </a>
                     </p>
-                    <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+                    <h2 className="titre-section mt-12 mb-5">
                         Cadre de travail et tarifs
-                    </h3>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    </h2>
+                    <p className="pb-3">
                         Tous les psychologues ne pratiquent pas l’EMDR. Sur le model des médecins spécialistes les tarifs sont adaptés en conséquences (formation continue et travail de supervision).<br/><br/>
                         <span className="font-bold text-bleu">90 euros</span> la séance de 45 minutes,<br/>
                         <span className="font-bold text-bleu">140 euros</span> la séance de 1h30 (séance de désensibilisation).<br/><br/>

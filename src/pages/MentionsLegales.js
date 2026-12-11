@@ -1,15 +1,15 @@
 import React from 'react';
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 
-const titleClass = "py-5 text-2xl text-bleu font-title font-semibold";
-const textClass = "pb-3 sm:text-lg";
+const titleClass = "sous-titre pt-6 pb-3";
+const textClass = "pb-3";
 
 const MentionsLegales = () => {
     return (
-        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10 mb-32">
+        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount/>
-            <div className="container mx-auto font-classic animate-appear mt-10 px-5 max-w-screen-md">
-                <h1 className="pt-10 pb-5 text-4xl text-bleu font-title font-semibold">
+            <div className="container mx-auto font-classic mt-10 px-4 max-w-screen-md">
+                <h1 className="titre-section pt-6 mb-8 !text-[34px] lg:!text-[40px]">
                     Mentions légales
                 </h1>
 

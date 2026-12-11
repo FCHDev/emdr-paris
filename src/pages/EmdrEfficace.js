@@ -3,92 +3,52 @@ import imageEfficace from "../assets/images/borddefalaise.jpeg";
 import accessSVG from "../assets/svg/access.svg";
 import stimulateSVG from "../assets/svg/energy-drink.svg";
 import linkSVG from "../assets/svg/link.svg";
-import { Card } from 'antd';
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
-const { Meta } = Card;
+import PageHero from "../components/PageHero";
 
 const EmdrEfficace = () => {
     return (
-        <div className="flex flex-col justify-center mx-auto pt-[125px] pb-10 mb-10">
+        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <div className="flex h-[300px] items-center font-classic overflow-hidden bg-orangePale relative -z-10">
-                <div className="absolute flex top-0 bg-bleu w-full h-full bg-opacity-30 text-white">
-                    <h1 className="w-3/4 text-4xl lg:text-5xl font-title font-semibold pl-10 pt-20">
-                        Pourquoi l’EMDR est-il efficace ?
-                    </h1>
-                </div>
-                <img
-                    className="w-full min-w-[320px] h-full lg:h-auto object-cover"
-                    src={imageEfficace}
-                    alt="paysage de montagne"/>
-            </div>
+            <PageHero image={imageEfficace} alt="paysage de montagne">Pourquoi l’EMDR est-il efficace ?</PageHero>
 
-            {/*<div className="w-full mx-auto h-[300px] overflow-y-hidden relative -z-10">*/}
-            {/*    <img className="absolute h-full lg:-top-[200px] w-full object-cover" src={imageEfficace} alt="accueil"/>*/}
-            {/*    <div className="absolute top-0 bg-bleu w-full h-full text-white bg-opacity-30 ">*/}
-            {/*        <h1 className="text-4xl lg:text-5xl font-title font-semibold pl-32 pt-20">*/}
-            {/*            Pourquoi l’EMDR est-il efficace ?*/}
-            {/*        </h1>*/}
-            {/*    </div>*/}
-            {/*</div>*/}
-
-            <div className="container mx-auto flex font-classic animate-appear mt-10 xl:mb-10">
-                <div className="px-5 flex flex-col justify-center">
-                    <h3 className=" py-5 pb-5 text-3xl text-bleu font-title font-semibold">
+            <div className="container mx-auto max-w-6xl flex font-classic mt-4">
+                <div className="px-4 flex flex-col">
+                    <h2 className="titre-section mt-12 mb-5">
                         Comment fonctionne l’EMDR ?
-                    </h3>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    </h2>
+                    <p className="pb-3">
                         L’originalité du protocole EMDR est de faire simple avec ce qui est compliqué (un
                         traumatisme). <br/>
                         <span className="font-semibold underline">3 grandes actions</span> vont être mises en place :
                     </p>
 
-                    <div className="flex w-3/4 mx-auto justify-evenly my-10 flex-wrap">
-                        <Card
-                            hoverable
-                            style={{
-                                width: 260,
-                                fontFamily: 'Montserrat',
-                                marginBottom: '10px',
-                            }}
-                            cover={<img alt="example" src={accessSVG} className={"h-[180px] w-auto py-3 bg-orange"}/>}
-                        >
-                            <Meta title="Accéder" description="...au présent à un souvenir (c’est toujours au présent que l’on souffre du passé). C'est « le désir de changement du patient »." className={"text-base"} />
-                        </Card>
-                        <Card
-                            hoverable
-                            style={{
-                                width: 260,
-                                fontFamily: 'Montserrat',
-                                marginBottom: '10px',
-                            }}
-                            cover={<img alt="example" src={stimulateSVG} className={"h-[180px] w-auto py-3 bg-vert"}/>}
-                        >
-                            <Meta title="Stimuler" description="...le système de traitement de l’information
-                            dans le cerveau." className={"text-base"} />
-                        </Card>
-                        <Card
-                            hoverable
-                            style={{
-                                width: 260,
-                                fontFamily: 'Montserrat',
-                                marginBottom: '10px',
-                            }}
-                            cover={<img alt="example" src={linkSVG} className={"h-[180px] w-auto py-3 bg-vertflash"}/>}
-                        >
-                            <Meta title="Faire se lier" description="...avec d’autres informations adaptées une
-                            expérience isolée que l’on va retraiter." className={"text-base"}/>
-                        </Card>
+                    <div className="grid gap-6 md:grid-cols-3 my-8">
+                        {[
+                            {titre: "Accéder", icone: accessSVG, fond: "bg-orange",
+                                texte: "…au présent à un souvenir (c’est toujours au présent que l’on souffre du passé). C'est « le désir de changement du patient »."},
+                            {titre: "Stimuler", icone: stimulateSVG, fond: "bg-vert",
+                                texte: "…le système de traitement de l’information dans le cerveau."},
+                            {titre: "Faire se lier", icone: linkSVG, fond: "bg-vertflash",
+                                texte: "…avec d’autres informations adaptées une expérience isolée que l’on va retraiter."},
+                        ].map((c) => (
+                            <div key={c.titre} className="carte text-center">
+                                <div className={`mx-auto mb-4 flex items-center justify-center h-20 w-20 rounded-full ${c.fond}`}>
+                                    <img src={c.icone} alt="" aria-hidden="true" className="h-11 w-11"/>
+                                </div>
+                                <h3 className="carte-titre mb-2">{c.titre}</h3>
+                                <p>{c.texte}</p>
+                            </div>
+                        ))}
                     </div>
 
-
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
-                        Notre porte d’entrée sera alors ce que souhaite travailler de patient (cible/situation
+                    <p className="pb-3">
+                        Notre porte d’entrée sera alors ce que souhaite travailler le patient (cible/situation
                         initiale). <br/>
                         <span className="font-semibold underline">3 temps du traitement</span> qui doivent tous être abordés :
                     </p>
-                    <div className="pb-3 flex items-center sm:text-lg 2xl:text-xl">
+                    <div className="pb-3 flex items-center">
                         <div
                             className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">1
                         </div>
@@ -97,19 +57,19 @@ const EmdrEfficace = () => {
                             et de ses déclencheurs.
                         </div>
                     </div>
-                    <div className="pb-3 flex items-center sm:text-lg 2xl:text-xl">
+                    <div className="pb-3 flex items-center">
                         <div
                             className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">2
                         </div>
                         <div>
                             Puis nous allons dans le <span className="font-semibold">passé</span> : identification
                             du <span className="font-semibold underline">souvenir-source</span> c’est-à-dire
-                            l’expérience la plus ancienne qui a créer les fondations de la
+                            l’expérience la plus ancienne qui a créé les fondations de la
                             problématique actuelle : <span className="italic">«
                             quand avez-vous vécu cela pour la première fois ? »</span>.
                         </div>
                     </div>
-                    <div className="pb-3 flex items-center sm:text-lg 2xl:text-xl">
+                    <div className="pb-3 flex items-center">
                         <div
                             className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">3
                         </div>
@@ -119,7 +79,7 @@ const EmdrEfficace = () => {
                             espéré).
                         </div>
                     </div>
-                    <p className="pb-3 sm:text-lg 2xl:text-xl">
+                    <p className="pb-3">
                         Nous voyons ici à quel point la thérapie EMDR apporte un souci particulier à retraiter
                         l’ensemble de l’expérience traumatique. L’idée est que les résultats puissent être complets et
                         surtout durables dans le temps.
