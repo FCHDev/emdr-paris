@@ -2,20 +2,23 @@ import {BrowserRouter, Route, Routes} from 'react-router-dom';
 import TopNavBanner from "./components/TopNavBanner";
 import Navbar from "./components/Navbar";
 import Accueil from "./pages/Accueil";
-import Contact from "./pages/Contact";
-import React from "react";
-import Faq from "./pages/Faq";
-import EmdrClinique from "./pages/EmdrClinique";
-import BougerLesYeux from "./pages/BougerLesYeux";
-import EmdrEfficace from "./pages/EmdrEfficace";
-import EmdrDecouvert from "./pages/EmdrDecouvert";
-import EmdrPhasesProtocol from "./pages/EmdrPhasesProtocol";
-import EmdrMethode from "./pages/EmdrMethode";
-import EmdrTrauma from "./pages/EmdrTrauma";
-import Dico from "./pages/Dico";
+import React, {lazy, Suspense} from "react";
 import Footer from "./components/Footer";
 import BlocRdv from "./components/BlocRdv";
-import MentionsLegales from "./pages/MentionsLegales";
+
+// Pages chargées à la demande (l'accueil reste dans le bundle principal).
+// webpackPrefetch : le navigateur les précharge en tâche de fond, la navigation reste instantanée.
+const Contact = lazy(() => import(/* webpackPrefetch: true */ "./pages/Contact"));
+const Faq = lazy(() => import(/* webpackPrefetch: true */ "./pages/Faq"));
+const EmdrClinique = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrClinique"));
+const BougerLesYeux = lazy(() => import(/* webpackPrefetch: true */ "./pages/BougerLesYeux"));
+const EmdrEfficace = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrEfficace"));
+const EmdrDecouvert = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrDecouvert"));
+const EmdrPhasesProtocol = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrPhasesProtocol"));
+const EmdrMethode = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrMethode"));
+const EmdrTrauma = lazy(() => import(/* webpackPrefetch: true */ "./pages/EmdrTrauma"));
+const Dico = lazy(() => import(/* webpackPrefetch: true */ "./pages/Dico"));
+const MentionsLegales = lazy(() => import(/* webpackPrefetch: true */ "./pages/MentionsLegales"));
 
 function App() {
     return (
@@ -25,6 +28,7 @@ function App() {
                 <Navbar/>
             </div>
             <div className="mx-auto">
+                <Suspense fallback={<div className="min-h-screen"/>}>
                 <Routes>
                     <Route exact path="/" element={<Accueil/>}/>
                     <Route exact path="/bougerlesyeux" element={<BougerLesYeux/>}/>
@@ -40,6 +44,7 @@ function App() {
                     <Route exact path="/mentions-legales" element={<MentionsLegales/>}/>
                     <Route path="*" element={<Accueil />} />
                 </Routes>
+                </Suspense>
             </div>
             <BlocRdv/>
             <Footer/>

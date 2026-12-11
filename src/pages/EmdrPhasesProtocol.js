@@ -1,13 +1,5 @@
 import React from 'react';
-import imageDecouvert from "../assets/images/forest.jpg"
-import phase1 from "../assets/images/phases/phase-1.jpg"
-import phase2 from "../assets/images/phases/phase-2.jpg"
-import phase3 from "../assets/images/phases/phase-3.jpg"
-import phase4 from "../assets/images/phases/phase-4.jpg"
-import phase5 from "../assets/images/phases/phase-5.jpg"
-import phase6 from "../assets/images/phases/phase-6.jpg"
-import phase7 from "../assets/images/phases/phase-7.jpg"
-import phase8 from "../assets/images/phases/phase-8.jpg"
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -15,7 +7,7 @@ const EmdrPhasesProtocol = () => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
-            <PageHero image={imageDecouvert} alt="route traversant une forêt baignée de lumière">Les 8 phases du protocole</PageHero>
+            <PageHero image={img.forest} alt="route traversant une forêt baignée de lumière">Les 8 phases du protocole</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">
@@ -32,7 +24,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase1}
+                            {...img.phase1}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -70,7 +63,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase2}
+                            {...img.phase2}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -107,7 +101,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase3}
+                            {...img.phase3}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -178,7 +173,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase4}
+                            {...img.phase4}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -218,7 +214,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase5}
+                            {...img.phase5}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -247,7 +244,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase6}
+                            {...img.phase6}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -277,7 +275,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase7}
+                            {...img.phase7}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"
@@ -310,7 +309,8 @@ const EmdrPhasesProtocol = () => {
                     <div className="relative block bg-bleu mb-6 rounded-[10px] overflow-hidden border-b-[6px] border-b-vertflash">
                         <img
                             alt=""
-                            src={phase8}
+                            {...img.phase8}
+                            sizes="(min-width: 1152px) 1100px, 100vw"
                             className="absolute inset-0 h-full w-full object-cover opacity-25"
                             loading="lazy"
                             decoding="async"

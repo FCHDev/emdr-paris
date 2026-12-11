@@ -15,6 +15,31 @@
     />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png"/>
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json"/>
+    <!-- Précharge la photo du bandeau de la page demandée, sans attendre le JS.
+         Les srcset doivent rester identiques à src/images.js (généré avec les images). -->
+    <script>
+        (function () {
+            var h = {
+                "/": "/img/hero/randonneurcouple-640.webp 640w, /img/hero/randonneurcouple-1024.webp 1024w, /img/hero/randonneurcouple-1434.webp 1434w",
+                "/methode": "/img/hero/man_sunset-640.webp 640w, /img/hero/man_sunset-1024.webp 1024w, /img/hero/man_sunset-1600.webp 1600w, /img/hero/man_sunset-1920.webp 1920w",
+                "/huitphases": "/img/hero/forest-640.webp 640w, /img/hero/forest-1024.webp 1024w, /img/hero/forest-1600.webp 1600w, /img/hero/forest-1920.webp 1920w",
+                "/dico": "/img/hero/laccheserys-640.webp 640w, /img/hero/laccheserys-1024.webp 1024w, /img/hero/laccheserys-1600.webp 1600w, /img/hero/laccheserys-2000.webp 2000w",
+                "/emdrefficace": "/img/hero/borddefalaise-640.webp 640w, /img/hero/borddefalaise-1024.webp 1024w, /img/hero/borddefalaise-1600.webp 1600w, /img/hero/borddefalaise-2000.webp 2000w",
+                "/emdrdecouvert": "/img/hero/foretverte-640.webp 640w, /img/hero/foretverte-1024.webp 1024w",
+                "/traumatisme": "/img/hero/fillemalheureusesursofa-640.webp 640w, /img/hero/fillemalheureusesursofa-1024.webp 1024w",
+                "/bougerlesyeux": "/img/hero/emdr-640.webp 640w, /img/hero/emdr-1024.webp 1024w",
+                "/faq": "/img/hero/questions-640.webp 640w, /img/hero/questions-1024.webp 1024w, /img/hero/questions-1600.webp 1600w, /img/hero/questions-1920.webp 1920w",
+                "/indication-clinique": "/img/hero/ruralfindete-640.webp 640w, /img/hero/ruralfindete-1024.webp 1024w, /img/hero/ruralfindete-1600.webp 1600w, /img/hero/ruralfindete-2000.webp 2000w"
+            };
+            var p = location.pathname.replace(/\/+$/, "") || "/";
+            if (p === "/contact" || p === "/mentions-legales") return;
+            var s = h[p] || h["/"];
+            var l = document.createElement("link");
+            l.rel = "preload"; l.as = "image"; l.setAttribute("imagesrcset", s);
+            l.setAttribute("imagesizes", "100vw"); l.setAttribute("fetchpriority", "high");
+            document.head.appendChild(l);
+        })();
+    </script>
 
     <title>
         EMDR Paris, spécialiste EMDR | Paris Pontoise Val d'Oise | Étienne DUMÉNIL, psychologue clinicien, psychanalyste

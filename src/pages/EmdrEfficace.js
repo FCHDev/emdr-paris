@@ -1,5 +1,5 @@
 import React from 'react';
-import imageEfficace from "../assets/images/borddefalaise.jpeg";
+import img from "../images";
 import accessSVG from "../assets/svg/access.svg";
 import stimulateSVG from "../assets/svg/energy-drink.svg";
 import linkSVG from "../assets/svg/link.svg";
@@ -11,7 +11,7 @@ const EmdrEfficace = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <PageHero image={imageEfficace} alt="paysage de montagne">Pourquoi l’EMDR est-il efficace ?</PageHero>
+            <PageHero image={img.borddefalaise} alt="paysage de montagne">Pourquoi l’EMDR est-il efficace ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">

@@ -1,11 +1,4 @@
-/*FONT CLASSIC*/
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
-
-/*FONT TITLE*/
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
-
-/*FONT HANDWRITING*/
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+/* Polices auto-hébergées : voir src/fonts.js */
 
 /*TAILWIND CSS*/
 @tailwind base;

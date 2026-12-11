@@ -1,5 +1,5 @@
 import React from 'react';
-import imageTrauma from "../assets/images/fillemalheureusesursofa.jpg";
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -8,7 +8,7 @@ const EmdrTrauma = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <PageHero image={imageTrauma} alt="femme qui se prend la tête entre les mains assise sur un canapé">Faut-il revivre son trauma pour s’en débarrasser ?</PageHero>
+            <PageHero image={img.fillemalheureusesursofa} alt="femme qui se prend la tête entre les mains assise sur un canapé">Faut-il revivre son trauma pour s’en débarrasser ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">

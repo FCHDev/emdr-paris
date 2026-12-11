@@ -1,5 +1,5 @@
 import React from 'react';
-import EMDRYeux from "../assets/images/emdr.jpg"
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -7,7 +7,7 @@ const BougerLesYeux = () => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
-            <PageHero image={EMDRYeux} alt="visage en gros plan avec deux doigts levés devant nous">Juste bouger les yeux ?</PageHero>
+            <PageHero image={img.emdr} alt="visage en gros plan avec deux doigts levés devant nous">Juste bouger les yeux ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">

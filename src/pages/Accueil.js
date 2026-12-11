@@ -1,8 +1,6 @@
 import React from 'react';
+import img from "../images";
 import {NavLink} from "react-router-dom";
-import imageAccueil from '../assets/images/randonneurcouple.jpeg';
-import soleil from "../assets/images/soleillacgele.jpg";
-import sherpa from "../assets/images/sherpa.jpg";
 import SVGProtocol from "../assets/svg/checklist.svg";
 import SVGTherapy from "../assets/svg/therapy.svg";
 import SVGStudies from "../assets/svg/open-book.svg";
@@ -52,7 +50,8 @@ const Accueil = () => {
 
             {/*BANDEAU D'ACCUEIL : le poème d'Éluard reste le cœur de la page*/}
             <section className="relative min-h-[620px] lg:min-h-[640px] overflow-hidden flex">
-                <img className="absolute inset-0 w-full h-full object-cover" src={imageAccueil}
+                <img className="absolute inset-0 w-full h-full object-cover" {...img.randonneurcouple} sizes="100vw"
+                     fetchpriority="high" decoding="async"
                      alt="deux randonneurs se tapent dans la main au sommet d’une montagne"/>
                 <div className="absolute inset-0 bg-black/40"/>
                 <div className="relative w-full flex flex-col items-center justify-center text-center px-6 pt-10 pb-16 lg:pb-20">
@@ -132,11 +131,11 @@ const Accueil = () => {
                             tout a changé. À moi d’ajouter : « et vous allez mieux ? ». Et au patient de répondre dans
                             un sourire : « oui je vais mieux ! ».
                         </p>
-                        <img src={soleil} className="w-full lg:w-auto lg:h-[200px] rounded-[10px] object-cover"
+                        <img {...img.soleillacgele} loading="lazy" decoding="async" className="w-full lg:w-auto lg:h-[200px] rounded-[10px] object-cover"
                              alt="soleil au-dessus d'un lac gelé avec un enfant qui joue"/>
                     </div>
                     <div className="flex flex-col lg:flex-row items-center gap-6">
-                        <img src={sherpa} className="w-full lg:w-auto lg:h-[200px] rounded-[10px] object-cover"
+                        <img {...img.sherpa} loading="lazy" decoding="async" className="w-full lg:w-auto lg:h-[200px] rounded-[10px] object-cover"
                              alt="sherpas qui portent des sacs en haute montagne"/>
                         <p>
                             <span className="font-semibold text-vert">« Le thérapeute-sherpa »</span> : résoudre ses

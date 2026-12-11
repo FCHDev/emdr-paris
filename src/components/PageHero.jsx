@@ -2,13 +2,17 @@ import React from 'react';
 import Vague from "./Vague";
 
 // Bandeau photo des pages intérieures : photo éclaircie, titre centré, bas en vague.
+// `image` : une entrée de src/images.js ({src, srcSet, width, height}).
 const PageHero = ({image, alt = "", position = "center", children}) => (
     <section className="relative h-[240px] lg:h-[340px] overflow-hidden">
         <img
             className="absolute inset-0 w-full h-full object-cover"
             style={{objectPosition: position}}
-            src={image}
+            {...image}
+            sizes="100vw"
             alt={alt}
+            fetchpriority="high"
+            decoding="async"
         />
         <div className="absolute inset-0 bg-black/30"/>
         <div className="relative h-full flex items-center justify-center px-6 pb-6">

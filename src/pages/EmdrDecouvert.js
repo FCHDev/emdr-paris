@@ -1,7 +1,5 @@
 import React from 'react';
-import imageDecouvert from "../assets/images/foretverte.jpg"
-import francineShapiro from "../assets/images/francine.jpg"
-import cerclePsy from "../assets/images/cerclePsy.jpg"
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -10,10 +8,10 @@ const EmdrDecouvert = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <PageHero image={imageDecouvert} alt="chemin qui se sépare en deux dans une forêt verdoyante">Comment l’EMDR a-t-il été découvert ?</PageHero>
+            <PageHero image={img.foretverte} alt="chemin qui se sépare en deux dans une forêt verdoyante">Comment l’EMDR a-t-il été découvert ?</PageHero>
 
             <div className="container mx-auto max-w-6xl px-4 flex flex-col lg:flex-row gap-6 items-center lg:items-start font-classic mt-4">
-                <img className="max-h-[150px] lg:max-h-[200px] w-auto rounded-full lg:mt-12 shrink-0" src={francineShapiro}
+                <img className="max-h-[150px] lg:max-h-[200px] w-auto rounded-full lg:mt-12 shrink-0" {...img.francine} decoding="async"
                      alt="Francine Shapiro, emdr"/>
                 <div className="w-full px-4 flex flex-col">
                     <h2 className="titre-section mt-12 mb-5">
@@ -58,7 +56,7 @@ const EmdrDecouvert = () => {
                     <a className="underline w-full flex flex-col items-center my-10"
                        href="https://www.scienceshumaines.com/comment-j-ai-decouvert-l-emdr-entretien-avec-francine-shapiro_fr_33648.html"
                        rel="noopener noreferrer" target="_blank">
-                        <img className="h-[400px] rounded-[10px] shadow-md" src={cerclePsy} alt="couverture Cercle Psy de décembre 2014"/>
+                        <img className="h-[400px] w-auto rounded-[10px] shadow-md" {...img.cerclePsy} loading="lazy" decoding="async" alt="couverture Cercle Psy de décembre 2014"/>
                         <p className="pb-3 pt-5">
                             Sciences Humaines : Comment j'ai découvert l'EMDR, entretien avec Francine Shapiro
                         </p>

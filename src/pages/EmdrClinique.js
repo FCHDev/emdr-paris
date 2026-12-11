@@ -1,5 +1,5 @@
 import React from 'react';
-import imageClinique from "../assets/images/ruralfindete.jpeg";
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -7,7 +7,7 @@ const EmdrClinique = () => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
-            <PageHero image={imageClinique} alt="chemin de campagne bordé d’arbres en fin d’été">Est-ce que l'EMDR est fait pour moi ?</PageHero>
+            <PageHero image={img.ruralfindete} alt="chemin de campagne bordé d’arbres en fin d’été">Est-ce que l'EMDR est fait pour moi ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">

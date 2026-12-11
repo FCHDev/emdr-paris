@@ -1,6 +1,5 @@
 import React from 'react';
-import imageMethode from "../assets/images/man_sunset.jpg";
-import imagePlombier from "../assets/images/plombier.jpg";
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -9,7 +8,7 @@ const EmdrMethode = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <PageHero image={imageMethode} alt="homme debout sur une crête au coucher du soleil">C'est quoi la méthode EMDR ?</PageHero>
+            <PageHero image={img.manSunset} alt="homme debout sur une crête au coucher du soleil">C'est quoi la méthode EMDR ?</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">
@@ -37,7 +36,7 @@ const EmdrMethode = () => {
                         l’expérience.
                     </p>
                     <div className="flex flex-col lg:flex-row">
-                        <img className="lg:h-[250px] w-full lg:w-auto object-cover rounded-t-[10px] lg:rounded-l-[10px] lg:rounded-tr-none" src={imagePlombier} alt="un plombier qui dépanne une machine à laver"/>
+                        <img className="lg:h-[250px] w-full lg:w-auto object-cover rounded-t-[10px] lg:rounded-l-[10px] lg:rounded-tr-none" {...img.plombier} sizes="(min-width: 1024px) 375px, 100vw" loading="lazy" decoding="async" alt="un plombier qui dépanne une machine à laver"/>
                         <p className="encadre lg:rounded-l-none">
                             <span className="font-semibold">Cas clinique</span> <br/>Pierre est artisan plombier. Après une
                             grosse journée de boulot il a eu un accident de voiture où il a fait plusieurs tonneaux sur

@@ -1,5 +1,5 @@
 import React from 'react';
-import imageClinique from "../assets/images/questions.jpg";
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -24,7 +24,7 @@ const Faq = () => {
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
 
-            <PageHero image={imageClinique} alt="statuette du Penseur de Rodin">Questions fréquentes</PageHero>
+            <PageHero image={img.questions} alt="statuette du Penseur de Rodin">Questions fréquentes</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">

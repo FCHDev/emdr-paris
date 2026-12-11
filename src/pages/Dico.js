@@ -1,5 +1,5 @@
 import React from 'react';
-import imageDico from "../assets/images/laccheserys.jpeg";
+import img from "../images";
 import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
 import PageHero from "../components/PageHero";
 
@@ -32,7 +32,7 @@ const Dico = () => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount />
-            <PageHero image={imageDico} alt="randonneur au bord d’un lac de montagne face aux sommets enneigés">Dico EMDR</PageHero>
+            <PageHero image={img.laccheserys} alt="randonneur au bord d’un lac de montagne face aux sommets enneigés">Dico EMDR</PageHero>
 
             <div className="container mx-auto max-w-6xl flex font-classic mt-4">
                 <div className="w-full px-4 flex flex-col">
