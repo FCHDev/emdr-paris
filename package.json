@@ -19,9 +19,10 @@
   },
   "scripts": {
     "start": "tinacms dev -c \"vite\"",
-    "build": "tinacms build && vite build",
+    "build": "tinacms build && vite build && vite build --ssr src/entry-server.jsx --outDir build-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "start:site": "vite"
+    "start:site": "vite",
+    "build:local": "tinacms build --local --skip-cloud-checks && vite build && vite build --ssr src/entry-server.jsx --outDir build-ssr && node scripts/prerender.mjs"
   },
   "browserslist": {
     "production": [

@@ -1,4 +1,4 @@
-import {BrowserRouter, Route, Routes} from 'react-router-dom';
+import {Route, Routes} from 'react-router-dom';
 import TopNavBanner from "./components/TopNavBanner";
 import Navbar from "./components/Navbar";
 import Bandeau from "./components/Bandeau";
@@ -6,6 +6,10 @@ import Accueil from "./pages/Accueil";
 import React, {lazy, Suspense} from "react";
 import Footer from "./components/Footer";
 import BlocRdv from "./components/BlocRdv";
+import Seo from "./components/Seo";
+import PageIntrouvable from "./pages/PageIntrouvable";
+
+// Le routeur est fourni par index.jsx (navigateur) ou entry-server.jsx (prérendu au build).
 
 // Pages chargées à la demande (l'accueil reste dans le bundle principal).
 const pages = {
@@ -33,6 +37,10 @@ const EmdrTrauma = lazy(pages.EmdrTrauma);
 const Dico = lazy(pages.Dico);
 const MentionsLegales = lazy(pages.MentionsLegales);
 
+// Liste des pages du site (sert au prérendu et au plan du site).
+export const routes = ["/", "/methode", "/huitphases", "/emdrefficace", "/emdrdecouvert", "/traumatisme",
+    "/bougerlesyeux", "/indication-clinique", "/faq", "/dico", "/contact", "/mentions-legales"];
+
 // Une fois la page affichée, le navigateur précharge les autres pages en tâche de fond :
 // la navigation reste instantanée sans alourdir le premier chargement.
 if (typeof window !== "undefined") {
@@ -44,7 +52,8 @@ if (typeof window !== "undefined") {
 
 function App() {
     return (
-        <BrowserRouter>
+        <>
+            <Seo/>
             <div className="menu fixed w-full top-0">
                 <TopNavBanner/>
                 <Navbar/>
@@ -64,14 +73,14 @@ function App() {
                     <Route exact path="/dico" element={<Dico/>}/>
                     <Route exact path="/contact" element={<Contact/>}/>
                     <Route exact path="/mentions-legales" element={<MentionsLegales/>}/>
-                    <Route path="*" element={<Accueil />} />
+                    <Route path="*" element={<PageIntrouvable/>}/>
                 </Routes>
                 </Suspense>
             </div>
             <BlocRdv/>
             <Footer/>
             <Bandeau/>
-        </BrowserRouter>
+        </>
     );
 }
 

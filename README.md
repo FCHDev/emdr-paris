@@ -8,7 +8,8 @@ React 18, React Router 7, Tailwind CSS 3, construit avec Vite et hébergé sur N
 
 - `npm install` : installe les dépendances.
 - `npm start` : lance le site en local sur http://localhost:3000, avec rechargement automatique.
-- `npm run build` : génère le site de production dans `build/`.
+- `npm run build` : génère le site de production dans `build/` (Tina, Vite, puis prérendu du HTML de chaque page).
+- `npm run build:local` : même chose sans Tina Cloud (pour tester en local).
 - `npm run preview` : sert le contenu de `build/` en local pour le vérifier.
 
 ## Déploiement
@@ -25,4 +26,7 @@ Chaque push sur `main` déclenche un déploiement Netlify (réglages dans `netli
   mettre à jour les deux.
 - `src/fonts.js` : polices auto-hébergées (@fontsource).
 - `public/__forms.html` : déclaration du formulaire de contact pour Netlify Forms.
-- `public/_headers`, `public/_redirects` : cache des fichiers statiques et redirection des routes vers l'application.
+- `public/_headers` : cache des fichiers statiques.
+- Référencement : `src/seo.js` (titre et description de chaque page), `scripts/prerender.mjs` (HTML complet
+  de chaque page, données structurées schema.org, `sitemap.xml`, `404.html`, `_redirects`). Une nouvelle page
+  doit être ajoutée à `routes` dans `src/App.jsx` et à `src/seo.js`.

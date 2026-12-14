@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import reglages from "../../content/reglages.json";
 import { avecContenu, champ } from "../contenu/avecContenu";
 
@@ -14,7 +14,9 @@ const lireFerme = (message) => {
 
 const Bandeau = ({contenu}) => {
     const { actif, message } = contenu.bandeau || {};
-    const [ferme, setFerme] = useState(() => lireFerme(message));
+    // Lu après le premier affichage, pour que le HTML prérendu et le navigateur concordent.
+    const [ferme, setFerme] = useState(true);
+    useEffect(() => { setFerme(lireFerme(message)); }, [message]);
     if (!actif || !message || ferme) return null;
 
     const fermer = () => {
