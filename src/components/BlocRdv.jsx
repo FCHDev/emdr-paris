@@ -1,10 +1,12 @@
 import React from 'react';
 import {NavLink, useLocation} from "react-router-dom";
 
-// Encadré "Prendre rendez-vous" affiché en bas de chaque page (sauf Contact).
+// Encadré "Prendre rendez-vous" affiché en bas de chaque page (sauf Contact et Mentions légales).
+const pagesSansBloc = ["/contact", "/mentions-legales"];
+
 const BlocRdv = () => {
     const {pathname} = useLocation();
-    if (pathname === "/contact") return null;
+    if (pagesSansBloc.includes(pathname.replace(/\/+$/, ""))) return null;
 
     return (
         <section className="container mx-auto max-w-6xl px-4 my-16 lg:my-20">

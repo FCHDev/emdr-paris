@@ -8,7 +8,7 @@ const MentionsLegales = () => {
     return (
         <div className="flex flex-col pt-[90px] lg:pt-[125px]">
             <ScrollToTopOnMount/>
-            <div className="container mx-auto font-classic mt-10 px-4 max-w-screen-md">
+            <div className="container mx-auto font-classic mt-10 mb-16 lg:mb-24 px-4 max-w-screen-md">
                 <h1 className="titre-section pt-6 mb-8 !text-[34px] lg:!text-[40px]">
                     Mentions légales
                 </h1>
