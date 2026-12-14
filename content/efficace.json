@@ -1,0 +1,32 @@
+{
+  "titre": "Pourquoi l’EMDR est-il efficace ?",
+  "sousTitre": "Comment fonctionne l’EMDR ?",
+  "intro": "L’originalité du protocole EMDR est de faire simple avec ce qui est compliqué (un traumatisme).\\\n**3 grandes actions** vont être mises en place :",
+  "actions": [
+    {
+      "titre": "Accéder",
+      "texte": "…au présent à un souvenir (c’est toujours au présent que l’on souffre du passé). C'est « le désir de changement du patient »."
+    },
+    {
+      "titre": "Stimuler",
+      "texte": "…le système de traitement de l’information dans le cerveau."
+    },
+    {
+      "titre": "Faire se lier",
+      "texte": "…avec d’autres informations adaptées une expérience isolée que l’on va retraiter."
+    }
+  ],
+  "tempsIntro": "Notre porte d’entrée sera alors ce que souhaite travailler le patient (cible/situation initiale).\\\n**3 temps du traitement** qui doivent tous être abordés :",
+  "temps": [
+    {
+      "texte": "Au **présent** : élaboration de la problématique actuelle et de ses déclencheurs."
+    },
+    {
+      "texte": "Puis nous allons dans le **passé** : identification du **souvenir-source** c’est-à-dire l’expérience la plus ancienne qui a créé les fondations de la problématique actuelle : *« quand avez-vous vécu cela pour la première fois ? »*."
+    },
+    {
+      "texte": "Et enfin nous allons dans le **futur** avec l’élaboration des scénarii du futur (à chaque déclencheur du présent correspondra un scénario du futur espéré)."
+    }
+  ],
+  "conclusion": "Nous voyons ici à quel point la thérapie EMDR apporte un souci particulier à retraiter l’ensemble de l’expérience traumatique. L’idée est que les résultats puissent être complets et surtout durables dans le temps."
+}

@@ -1,94 +1,63 @@
 import React from 'react';
 import img from "../images";
+import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
+import PageHero from "../components/PageHero";
+import {avecContenu, champ} from "../contenu/avecContenu";
+import Texte from "../contenu/Texte";
+import contenuPage from "../../content/efficace.json";
 import accessSVG from "../assets/svg/access.svg";
 import stimulateSVG from "../assets/svg/energy-drink.svg";
 import linkSVG from "../assets/svg/link.svg";
-import ScrollToTopOnMount from "../components/ScrollToTopOnMount";
-import PageHero from "../components/PageHero";
 
-const EmdrEfficace = () => {
-    return (
-        <div className="flex flex-col pt-[90px] lg:pt-[125px]">
-            <ScrollToTopOnMount />
+const chargerContenu = () =>
+    import("../../tina/__generated__/client").then(({default: client}) =>
+        client.queries.efficace({relativePath: "efficace.json"}));
 
-            <PageHero image={img.borddefalaise} alt="paysage de montagne">Pourquoi l’EMDR est-il efficace ?</PageHero>
+const Titre = ({contenu}) => <span data-tina-field={champ(contenu, "titre")}>{contenu.titre}</span>;
 
-            <div className="container mx-auto max-w-6xl flex font-classic mt-4">
-                <div className="w-full px-4 flex flex-col">
-                    <h2 className="titre-section mt-12 mb-5">
-                        Comment fonctionne l’EMDR ?
-                    </h2>
-                    <p className="pb-3">
-                        L’originalité du protocole EMDR est de faire simple avec ce qui est compliqué (un
-                        traumatisme). <br/>
-                        <span className="font-semibold underline">3 grandes actions</span> vont être mises en place :
-                    </p>
+// Icône et couleur de chaque carte « action » (le texte vient de content/efficace.json).
+const styleActions = [
+    {icone: accessSVG, fond: "bg-orange"},
+    {icone: stimulateSVG, fond: "bg-vert"},
+    {icone: linkSVG, fond: "bg-vertflash"},
+];
 
-                    <div className="grid gap-6 md:grid-cols-3 my-8">
-                        {[
-                            {titre: "Accéder", icone: accessSVG, fond: "bg-orange",
-                                texte: "…au présent à un souvenir (c’est toujours au présent que l’on souffre du passé). C'est « le désir de changement du patient »."},
-                            {titre: "Stimuler", icone: stimulateSVG, fond: "bg-vert",
-                                texte: "…le système de traitement de l’information dans le cerveau."},
-                            {titre: "Faire se lier", icone: linkSVG, fond: "bg-vertflash",
-                                texte: "…avec d’autres informations adaptées une expérience isolée que l’on va retraiter."},
-                        ].map((c) => (
-                            <div key={c.titre} className="carte text-center">
-                                <div className={`mx-auto mb-4 flex items-center justify-center h-20 w-20 rounded-full ${c.fond}`}>
-                                    <img src={c.icone} alt="" aria-hidden="true" className="h-11 w-11"/>
-                                </div>
-                                <h3 className="carte-titre mb-2">{c.titre}</h3>
-                                <p>{c.texte}</p>
+const EmdrEfficace = ({contenu}) => (
+    <div className="flex flex-col pt-[90px] lg:pt-[125px]">
+        <ScrollToTopOnMount/>
+
+        <PageHero image={img.borddefalaise} alt="paysage de montagne"><Titre contenu={contenu}/></PageHero>
+
+        <div className="container mx-auto max-w-6xl flex font-classic mt-4">
+            <div className="w-full px-4 flex flex-col">
+                <h2 className="titre-section mt-12 mb-5" data-tina-field={champ(contenu, "sousTitre")}>{contenu.sousTitre}</h2>
+                <Texte contenu={contenu.intro} p="pb-3" gras="font-semibold underline" data-tina-field={champ(contenu, "intro")}/>
+
+                <div className="grid gap-6 md:grid-cols-3 my-8">
+                    {contenu.actions.map((c, i) => (
+                        <div key={i} className="carte text-center">
+                            <div className={`mx-auto mb-4 flex items-center justify-center h-20 w-20 rounded-full ${styleActions[i % 3].fond}`}>
+                                <img src={styleActions[i % 3].icone} alt="" aria-hidden="true" className="h-11 w-11"/>
                             </div>
-                        ))}
-                    </div>
-
-                    <p className="pb-3">
-                        Notre porte d’entrée sera alors ce que souhaite travailler le patient (cible/situation
-                        initiale). <br/>
-                        <span className="font-semibold underline">3 temps du traitement</span> qui doivent tous être abordés :
-                    </p>
-                    <div className="pb-3 flex items-center">
-                        <div
-                            className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">1
+                            <h3 className="carte-titre mb-2" data-tina-field={champ(c, "titre")}>{c.titre}</h3>
+                            <Texte contenu={c.texte} p="" data-tina-field={champ(c, "texte")}/>
                         </div>
-                        <div>
-                            Au <span className="font-semibold">présent</span> : élaboration de la problématique actuelle
-                            et de ses déclencheurs.
-                        </div>
-                    </div>
-                    <div className="pb-3 flex items-center">
-                        <div
-                            className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">2
-                        </div>
-                        <div>
-                            Puis nous allons dans le <span className="font-semibold">passé</span> : identification
-                            du <span className="font-semibold underline">souvenir-source</span> c’est-à-dire
-                            l’expérience la plus ancienne qui a créé les fondations de la
-                            problématique actuelle : <span className="italic">«
-                            quand avez-vous vécu cela pour la première fois ? »</span>.
-                        </div>
-                    </div>
-                    <div className="pb-3 flex items-center">
-                        <div
-                            className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">3
-                        </div>
-                        <div>
-                            Et enfin nous allons dans le <span className="font-semibold">futur</span> avec l’élaboration
-                            des scénarii du futur (à chaque déclencheur du présent correspondra un scénario du futur
-                            espéré).
-                        </div>
-                    </div>
-                    <p className="pb-3">
-                        Nous voyons ici à quel point la thérapie EMDR apporte un souci particulier à retraiter
-                        l’ensemble de l’expérience traumatique. L’idée est que les résultats puissent être complets et
-                        surtout durables dans le temps.
-                    </p>
+                    ))}
                 </div>
+
+                <Texte contenu={contenu.tempsIntro} p="pb-3" gras="font-semibold underline" data-tina-field={champ(contenu, "tempsIntro")}/>
+                {contenu.temps.map((t, i) => (
+                    <div key={i} className="pb-3 flex items-center">
+                        <div className="bg-vert text-white font-semibold rounded-full flex justify-center items-center min-w-[30px] h-[30px] mr-2">
+                            {i + 1}
+                        </div>
+                        <Texte contenu={t.texte} p="" gras="font-semibold" data-tina-field={champ(t, "texte")}/>
+                    </div>
+                ))}
+                <Texte contenu={contenu.conclusion} p="pb-3" data-tina-field={champ(contenu, "conclusion")}/>
             </div>
-
         </div>
-    );
-};
+    </div>
+);
 
-export default EmdrEfficace;
+export default avecContenu(EmdrEfficace, "efficace", contenuPage, chargerContenu);

@@ -26,6 +26,10 @@ function lireMarkdown(md) {
         type: "root",
         children: md.trim().split(/\n\s*\n/).map((bloc) => {
             const lignes = bloc.split("\n");
+            // Liste à puces : chaque ligne commence par « - » ou « * ».
+            if (lignes.every((l) => /^\s*[-*]\s+/.test(l))) {
+                return { type: "ul", children: lignes.map((l) => ({ type: "li", children: enLigne(l.replace(/^\s*[-*]\s+/, "")) })) };
+            }
             const enfants = [];
             lignes.forEach((ligne, i) => {
                 const coupure = /(\\| {2,})$/.test(ligne);
@@ -41,7 +45,8 @@ function lireMarkdown(md) {
 // Accepte le markdown du fichier JSON (site public) ou l'arbre renvoyé par Tina (dans l'éditeur).
 // Les classes permettent de garder le style propre à chaque bloc (ex. gras en vert dans les métaphores).
 // Les liens internes (« /faq ») passent par le routeur, les liens externes s'ouvrent dans un nouvel onglet.
-export default function Texte({ contenu, p = "mb-3 last:mb-0", gras, italique, lien = "font-semibold text-vert underline", ...props }) {
+export default function Texte({ contenu, p = "mb-3 last:mb-0", gras, italique, lien = "font-semibold text-vert underline",
+                                  liste = "list-disc pl-6 mb-3", element = "li", ...props }) {
     const arbre = typeof contenu === "string" ? lireMarkdown(contenu) : contenu;
     if (!arbre?.children) return null;
 
@@ -64,11 +69,13 @@ export default function Texte({ contenu, p = "mb-3 last:mb-0", gras, italique, l
             case "p":
                 return <p key={i} className={p}>{(n.children || []).map(rendre)}</p>;
             case "ul":
-                return <ul key={i} className="list-disc pl-6 mb-3">{(n.children || []).map(rendre)}</ul>;
+                return <ul key={i} className={liste}>{(n.children || []).map(rendre)}</ul>;
             case "ol":
                 return <ol key={i} className="list-decimal pl-6 mb-3">{(n.children || []).map(rendre)}</ol>;
             case "li":
-                return <li key={i}>{(n.children || []).map(rendre)}</li>;
+                return <li key={i} className={element === "li" ? undefined : element}>{(n.children || []).map(rendre)}</li>;
+            case "lic":
+                return <React.Fragment key={i}>{(n.children || []).map(rendre)}</React.Fragment>;
             default:
                 return <React.Fragment key={i}>{(n.children || []).map(rendre)}</React.Fragment>;
         }
