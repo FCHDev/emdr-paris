@@ -19,7 +19,9 @@ const MentionsLegales = () => {
                     Cabinets : 6 rue des Maréchaux, 95300 Pontoise et 9 rue Godot de Mauroy, 75009 Paris<br/>
                     Email : <a className="text-vert font-semibold" href="mailto:etiennedumenil@gmail.com">etiennedumenil@gmail.com</a><br/>
                     Téléphone : <a className="text-vert font-semibold" href="tel:+33633544582">06 33 54 45 82</a><br/>
-                    Numéro SIRET : 525 043 402 00037<br/>
+                    Numéro SIRET : 525 043 402 00045<br/>
+                    Numéro RPPS : 10008900598<br/>
+                    Numéro ADELI : 75 93 3363 6<br/>
                     Directeur de la publication : Étienne Duménil
                 </p>
 

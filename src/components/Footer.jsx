@@ -12,6 +12,9 @@ const Footer = () => {
                 </NavLink>
                 <span aria-hidden="true">|</span>
                 <span>Réalisé par François Chevalier</span>
+                <span className="basis-full">
+                    Psychologue clinicien · N° RPPS 10008900598 · N° ADELI 75 93 3363 6
+                </span>
             </div>
         </footer>
     );

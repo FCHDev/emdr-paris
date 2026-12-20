@@ -55,6 +55,18 @@ const grapheCommun = [
         jobTitle: "Psychologue clinicien, psychanalyste et thérapeute EMDR",
         url: url("/"), telephone,
         sameAs: ["https://www.psy95.paris"],
+        email: "etiennedumenil@gmail.com",
+        identifier: [
+            { "@type": "PropertyValue", propertyID: "RPPS", value: "10008900598" },
+            { "@type": "PropertyValue", propertyID: "ADELI", value: "759333636" },
+        ],
+        hasCredential: {
+            "@type": "EducationalOccupationalCredential",
+            name: "Formation initiale à la thérapie EMDR (niveaux 1 et 2, avec supervisions)",
+            credentialCategory: "Formation professionnelle",
+            dateCreated: "2021-03-03",
+            recognizedBy: { "@type": "Organization", name: "Institut Français d’EMDR", url: "https://www.ifemdr.fr" },
+        },
         knowsAbout: ["EMDR", "Psychothérapie", "Psychanalyse", "Psychotraumatologie"],
         knowsLanguage: "fr",
         workLocation: [{ "@id": ID.paris }, { "@id": ID.pontoise }],
