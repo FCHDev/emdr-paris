@@ -72,9 +72,8 @@ const grapheCommun = [
             },
             {
                 "@type": "EducationalOccupationalCredential",
-                name: "Formation initiale à la thérapie EMDR (niveaux 1 et 2, avec supervisions)",
+                name: "Praticien de la thérapie EMDR",
                 credentialCategory: "Formation professionnelle",
-                dateCreated: "2021-03-03",
                 recognizedBy: { "@type": "Organization", name: "Institut Français d’EMDR", url: "https://www.ifemdr.fr" },
             },
         ],
