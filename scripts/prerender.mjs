@@ -32,7 +32,7 @@ const ID = { personne: SITE.url + "/#etienne-dumenil", site: SITE.url + "/#site"
     paris: SITE.url + "/#cabinet-paris", pontoise: SITE.url + "/#cabinet-pontoise" };
 const telephone = "+33633544582";
 
-const cabinet = (id, nom, rue, cp, ville, lat, lon) => ({
+const cabinet = (id, nom, rue, cp, ville, lat, lon, ficheGoogle) => ({
     "@type": "MedicalBusiness",
     "@id": id,
     name: nom,
@@ -42,6 +42,8 @@ const cabinet = (id, nom, rue, cp, ville, lat, lon) => ({
     priceRange: "90 € – 140 €",
     address: { "@type": "PostalAddress", streetAddress: rue, postalCode: cp, addressLocality: ville, addressCountry: "FR" },
     geo: { "@type": "GeoCoordinates", latitude: lat, longitude: lon },
+    hasMap: ficheGoogle,
+    sameAs: [ficheGoogle],
     founder: { "@id": ID.personne },
 });
 
@@ -60,21 +62,33 @@ const grapheCommun = [
             { "@type": "PropertyValue", propertyID: "RPPS", value: "10008900598" },
             { "@type": "PropertyValue", propertyID: "ADELI", value: "759333636" },
         ],
-        hasCredential: {
-            "@type": "EducationalOccupationalCredential",
-            name: "Formation initiale à la thérapie EMDR (niveaux 1 et 2, avec supervisions)",
-            credentialCategory: "Formation professionnelle",
-            dateCreated: "2021-03-03",
-            recognizedBy: { "@type": "Organization", name: "Institut Français d’EMDR", url: "https://www.ifemdr.fr" },
-        },
+        hasCredential: [
+            {
+                "@type": "EducationalOccupationalCredential",
+                name: "Master de psychologie, spécialité psychologie clinique et psychopathologie",
+                credentialCategory: "Diplôme national de master",
+                dateCreated: "2010",
+                recognizedBy: { "@type": "CollegeOrUniversity", name: "Université Paris VII (Paris Diderot)" },
+            },
+            {
+                "@type": "EducationalOccupationalCredential",
+                name: "Formation initiale à la thérapie EMDR (niveaux 1 et 2, avec supervisions)",
+                credentialCategory: "Formation professionnelle",
+                dateCreated: "2021-03-03",
+                recognizedBy: { "@type": "Organization", name: "Institut Français d’EMDR", url: "https://www.ifemdr.fr" },
+            },
+        ],
+        alumniOf: { "@type": "CollegeOrUniversity", name: "Université Paris VII (Paris Diderot)" },
         knowsAbout: ["EMDR", "Psychothérapie", "Psychanalyse", "Psychotraumatologie"],
         knowsLanguage: "fr",
         workLocation: [{ "@id": ID.paris }, { "@id": ID.pontoise }],
     },
     cabinet(ID.paris, "Étienne Duménil, psychologue EMDR à Paris 9 (Madeleine / Saint-Lazare / Opéra)",
-        "9 rue Godot de Mauroy", "75009", "Paris", 48.870824, 2.326739),
+        "9 rue Godot de Mauroy", "75009", "Paris", 48.870824, 2.326739,
+        "https://maps.google.com/?cid=2730837982188358578"),
     cabinet(ID.pontoise, "Étienne Duménil, psychologue EMDR à Pontoise (Val-d’Oise)",
-        "6 rue des Maréchaux", "95300", "Pontoise", 49.04874, 2.091393),
+        "6 rue des Maréchaux", "95300", "Pontoise", 49.04874, 2.091393,
+        "https://maps.google.com/?cid=5356701721949638462"),
 ];
 
 const grapheFaq = {
